@@ -1,0 +1,500 @@
+employee_name,user_id,email,role,projects,business_unit,functional_unit,department,team,supervisor,start_date,end_date
+Nicholas Fletcher Pruitt,NFP2441,Nicholas.Fletcher.Pruitt@dtaa.com,ITAdmin,,1,1 - Adminstration,5 - Security,8 - ElectronicSecurity,Madison Charissa Malone,01-12-2009 00:00,01-06-2011
+Abraham Dante Rodgers,ADR1517,Abraham.Dante.Rodgers@dtaa.com,ProductionLineWorker,,1,5 - Manufacturing_Commercial,3 - Assembly,4 - AssemblyDept,Mark William Horne,01-12-2009 00:00,01-06-2011
+Medge Wilma Blackburn,MWB4000,Medge.Wilma.Blackburn@dtaa.com,ProductionLineWorker,,1,6 - Manufacturing_Government,3 - Assembly,14 - AssemblyDept,Hillary Zenaida Adkins,01-12-2009 00:00,01-06-2011
+Meghan Laurel Salazar,MLS2856,Meghan.Laurel.Salazar@dtaa.com,ProductionLineWorker,,1,6 - Manufacturing_Government,3 - Assembly,8 - AssemblyDept,Demetria Sage Melendez,01-12-2009 00:00,01-06-2011
+Beau Todd Romero,BTR2026,Beau.Todd.Romero@dtaa.com,MechanicalEngineer,,1,3 - ResearchAndEngineering_Government_Domestic,4 - Engineering,16 - TestAndEvalualtion,Elijah Valentine Fuentes,01-12-2009 00:00,01-06-2011
+Zephania Chaim Terry,ZCT1009,Zephania.Chaim.Terry@dtaa.com,Manager,Project 31,1,4 - ResearchAndEngineering_Government_Foreign,3 - SoftwareManagement,5 - DesktopSoftware,Aidan Ryder Bird,01-12-2009 00:00,01-06-2011
+Sierra Emily Mendez,SEM1983,Sierra.Emily.Mendez@dtaa.com,MaterialsEngineer,,1,3 - ResearchAndEngineering_Government_Domestic,4 - Engineering,14 - MaterialsEngineering,Yasir Davis Moore,01-12-2009 00:00,01-06-2010
+Bell Daria White,BDW1459,Bell.Daria.White@dtaa.com,ComputerScientist,,1,4 - ResearchAndEngineering_Government_Foreign,4 - Engineering,10 - SystemsEngineering,Zenia Basia Whitley,01-12-2009 00:00,01-06-2011
+Fulton August Jackson,FAJ3101,Fulton.August.Jackson@dtaa.com,SystemsEngineer,,1,2 - ResearchAndEngineering_Commercial,4 - Engineering,24 - SystemsEngineering,Hop Alfonso Palmer,01-12-2009 00:00,01-06-2011
+Carl Louis Rice,CLR1239,Carl.Louis.Rice@dtaa.com,HardwareEngineer,,1,3 - ResearchAndEngineering_Government_Domestic,3 - SoftwareManagement,6 - EmbeddedSoftware,Scarlet Genevieve Contreras,01-12-2009 00:00,01-09-2010
+Lucius Orlando Patton,LOP1708,Lucius.Orlando.Patton@dtaa.com,Manager,Project 13,1,2 - ResearchAndEngineering_Commercial,3 - SoftwareManagement,8 - DesktopSoftware,Reed Charles Fletcher,01-12-2009 00:00,01-06-2011
+Garth Kenyon Kirkland,GKK2422,Garth.Kenyon.Kirkland@dtaa.com,SecurityGuard,,1,1 - Adminstration,5 - Security,7 - BuildingSecurity,Armand Myles Jimenez,01-12-2009 00:00,01-06-2011
+Micah Yoshio Bass,MYB3817,Micah.Yoshio.Bass@dtaa.com,Technician,,1,9 - SalesAndMarketing_Government,3 - FieldService,6 - RegionalFieldService,Uriah Sean Collins,01-12-2009 00:00,01-06-2011
+James Bradley Osborn,JBO2839,James.Bradley.Osborn@dtaa.com,StockroomClerk,,1,6 - Manufacturing_Government,3 - Assembly,7 - Stockroom,Britanney Ursa Shepard,01-12-2009 00:00,01-06-2011
+Jeanette Tallulah Carroll,JTC0941,Jeanette.Tallulah.Carroll@dtaa.com,Technician,,1,8 - SalesAndMarketing_Commercial,3 - FieldService,1 - RegionalFieldService,Jessamine Madeson Eaton,01-12-2009 00:00,01-06-2011
+Iona Kendall Allison,IKA2925,Iona.Kendall.Allison@dtaa.com,Technician,,1,8 - SalesAndMarketing_Commercial,3 - FieldService,4 - RegionalFieldService,Nolan Jerome Wagner,01-12-2009 00:00,01-06-2011
+Josiah Sloane Neal,JSN1905,Josiah.Sloane.Neal@dtaa.com,Scientist,,1,3 - ResearchAndEngineering_Government_Domestic,2 - Research,3 - Lab,Quincy Joshua Olsen,01-12-2009 00:00,01-06-2011
+Jeanette Rhona Levine,JRL2365,Jeanette.Rhona.Levine@dtaa.com,Technician,,1,9 - SalesAndMarketing_Government,3 - FieldService,3 - RegionalFieldService,Rhea Lydia Stein,01-12-2009 00:00,01-06-2011
+Grant Jin Baird,GJB0850,Grant.Jin.Baird@dtaa.com,StockroomClerk,,1,5 - Manufacturing_Commercial,3 - Assembly,1 - Stockroom,Hammett Zeus Hodge,01-12-2009 00:00,01-06-2011
+Lana Myra Davidson,LMD2804,Lana.Myra.Davidson@dtaa.com,ProductionLineWorker,,1,5 - Manufacturing_Commercial,3 - Assembly,8 - AssemblyDept,Kuame Alvin Henry,01-12-2009 00:00,01-06-2011
+Kai Melissa Bradford,KMB3003,Kai.Melissa.Bradford@dtaa.com,ChiefEngineer,Project 1,1,3 - ResearchAndEngineering_Government_Domestic,4 - Engineering,23 - ElectricalEngineering,Zahir Byron Wells,01-12-2009 00:00,01-06-2011
+Leila Whilemina Valdez,LWV1525,Leila.Whilemina.Valdez@dtaa.com,ProductionLineWorker,,1,5 - Manufacturing_Commercial,3 - Assembly,4 - AssemblyDept,Mark William Horne,01-12-2009 00:00,01-06-2011
+Rebecca Blythe Booker,RBB3867,Rebecca.Blythe.Booker@dtaa.com,Mathematician,,1,2 - ResearchAndEngineering_Commercial,2 - Research,7 - Lab,Zelda Aretha Wallace,01-12-2009 00:00,01-06-2011
+Aiko Rebecca Frost,ARF0575,Aiko.Rebecca.Frost@dtaa.com,HardwareEngineer,,1,2 - ResearchAndEngineering_Commercial,4 - Engineering,5 - SystemsEngineering,Dora Aretha Macdonald,01-12-2009 00:00,01-06-2011
+Wyoming Sage Clay,WSC2981,Wyoming.Sage.Clay@dtaa.com,Technician,,1,9 - SalesAndMarketing_Government,3 - FieldService,4 - RegionalFieldService,Sarah Lilah Mason,01-12-2009 00:00,01-06-2011
+Hilda Kellie Townsend,HKT1778,Hilda.Kellie.Townsend@dtaa.com,Scientist,,1,2 - ResearchAndEngineering_Commercial,2 - Research,3 - Lab,Abel Cruz Wiley,01-12-2009 00:00,01-06-2011
+Meredith Anne Solomon,MAS3218,Meredith.Anne.Solomon@dtaa.com,ElectricalEngineer,,1,4 - ResearchAndEngineering_Government_Foreign,4 - Engineering,23 - ElectricalEngineering,Driscoll Darius Lawrence,01-12-2009 00:00,01-02-2011
+Margaret Jennifer Gallagher,MJG2304,Margaret.Jennifer.Gallagher@dtaa.com,Technician,,1,8 - SalesAndMarketing_Commercial,3 - FieldService,3 - RegionalFieldService,Eric Macaulay Sanchez,01-12-2009 00:00,01-06-2011
+Charissa Christine Hatfield,CCH1508,Charissa.Christine.Hatfield@dtaa.com,ProductionLineWorker,,1,5 - Manufacturing_Commercial,3 - Assembly,4 - AssemblyDept,Mark William Horne,01-12-2009 00:00,01-06-2011
+Hedy Darryl Noble,HDN2609,Hedy.Darryl.Noble@dtaa.com,ElectricalEngineer,,1,3 - ResearchAndEngineering_Government_Domestic,4 - Engineering,18 - ElectricalEngineering,Malcolm Amal Rollins,01-12-2009 00:00,01-06-2011
+Fay Cheyenne Mcfadden,FCM3926,Fay.Cheyenne.Mcfadden@dtaa.com,StockroomClerk,,1,5 - Manufacturing_Commercial,3 - Assembly,13 - Stockroom,Winter Adele Hahn,01-12-2009 00:00,01-06-2011
+Deborah Marcia Richards,DMR0336,Deborah.Marcia.Richards@dtaa.com,StockroomClerk,,1,6 - Manufacturing_Government,3 - Assembly,1 - Stockroom,Bianca Rebecca Schultz,01-12-2009 00:00,01-06-2011
+Xyla Alea Berg,XAB0936,Xyla.Alea.Berg@dtaa.com,Technician,,1,8 - SalesAndMarketing_Commercial,3 - FieldService,1 - RegionalFieldService,Jessamine Madeson Eaton,01-12-2009 00:00,01-08-2010
+Lucius Cole Buckley,LCB2041,Lucius.Cole.Buckley@dtaa.com,Physicist,,1,4 - ResearchAndEngineering_Government_Foreign,2 - Research,3 - Lab,Lamar Benjamin Johnston,01-12-2009 00:00,01-06-2011
+Zahir Jakeem Boyd,ZJB0552,Zahir.Jakeem.Boyd@dtaa.com,ElectricalEngineer,,1,2 - ResearchAndEngineering_Commercial,4 - Engineering,3 - ElectricalEngineering,Fredericka Kessie Stein,01-12-2009 00:00,01-06-2011
+Alea Kameko Phillips,AKP3573,Alea.Kameko.Phillips@dtaa.com,ElectricalEngineer,,1,3 - ResearchAndEngineering_Government_Domestic,4 - Engineering,25 - SystemsEngineering,Gage Yardley Hester,01-12-2009 00:00,01-12-2010
+Jade Rebekah Austin,JRA0522,Jade.Rebekah.Austin@dtaa.com,TechnicalWriter,Project 0,1,2 - ResearchAndEngineering_Commercial,4 - Engineering,1 - Publications,Sonia Francesca Leblanc,01-12-2009 00:00,01-06-2011
+Rhea Lydia Stein,RLS1738,Rhea.Lydia.Stein@dtaa.com,FieldServiceEngineer,,1,9 - SalesAndMarketing_Government,3 - FieldService,3 - RegionalFieldService,Denton Colin Burch,01-12-2009 00:00,01-06-2011
+Cullen Walter Klein,CWK2870,Cullen.Walter.Klein@dtaa.com,ProductionLineWorker,,1,6 - Manufacturing_Government,3 - Assembly,8 - AssemblyDept,Demetria Sage Melendez,01-12-2009 00:00,01-06-2011
+Brynne Ramona Hendrix,BRH1107,Brynne.Ramona.Hendrix@dtaa.com,ElectricalEngineer,,1,2 - ResearchAndEngineering_Commercial,3 - SoftwareManagement,6 - EmbeddedSoftware,Carl Alfonso Roman,01-12-2009 00:00,01-06-2011
+Thomas Edward Ferguson,TEF3555,Thomas.Edward.Ferguson@dtaa.com,Mathematician,,1,3 - ResearchAndEngineering_Government_Domestic,2 - Research,6 - Lab,Cora Noelle Hanson,01-12-2009 00:00,01-06-2011
+Gillian Eliana Hill,GEH0420,Gillian.Eliana.Hill@dtaa.com,Technician,Project 73,1,9 - SalesAndMarketing_Government,3 - FieldService,1 - RegionalFieldService,Sydney Medge Ellis,01-12-2009 00:00,01-06-2011
+Vivien Carly Vaughan,VCV2521,Vivien.Carly.Vaughan@dtaa.com,ComputerScientist,Project 80,1,2 - ResearchAndEngineering_Commercial,4 - Engineering,20 - SystemsEngineering,Carter Charles Wells,01-12-2009 00:00,01-06-2011
+Lisandra Jane Reid,LJR0253,Lisandra.Jane.Reid@dtaa.com,TechnicalWriter,Project 0,1,4 - ResearchAndEngineering_Government_Foreign,4 - Engineering,1 - Publications,Fuller Taylor Spears,01-12-2009 00:00,01-06-2011
+Robert Peter Hull,RPH2326,Robert.Peter.Hull@dtaa.com,Salesman,,1,9 - SalesAndMarketing_Government,2 - Sales,3 - RegionalSales,Adele Deirdre Guthrie,01-12-2009 00:00,01-06-2011
+Fitzgerald Justin Oliver,FJO1828,Fitzgerald.Justin.Oliver@dtaa.com,MechanicalEngineer,,1,2 - ResearchAndEngineering_Commercial,4 - Engineering,12 - MechanicalEngineering,Audra Serina Hunt,01-12-2009 00:00,01-06-2011
+Janna Ima Gibbs,JIG1936,Janna.Ima.Gibbs@dtaa.com,WebDeveloper,Project 46,1,3 - ResearchAndEngineering_Government_Domestic,3 - SoftwareManagement,9 - WebSoftware,Patience Raya Holt,01-12-2009 00:00,01-06-2011
+Odette Aileen Slater,OAS0991,Odette.Aileen.Slater@dtaa.com,Manager,Project 21,1,2 - ResearchAndEngineering_Commercial,3 - SoftwareManagement,5 - DesktopSoftware,Reed Charles Fletcher,01-12-2009 00:00,01-06-2011
+Caleb Rooney Thomas,CRT2273,Caleb.Rooney.Thomas@dtaa.com,Salesman,,1,8 - SalesAndMarketing_Commercial,2 - Sales,3 - RegionalSales,Gillian Nelle Holland,01-12-2009 00:00,01-06-2011
+Karen Germane Rosa,KGR2815,Karen.Germane.Rosa@dtaa.com,ProductionLineWorker,,1,5 - Manufacturing_Commercial,3 - Assembly,8 - AssemblyDept,Kuame Alvin Henry,01-12-2009 00:00,01-06-2011
+Aurora Celeste Hogan,ACH1910,Aurora.Celeste.Hogan@dtaa.com,Mathematician,,1,3 - ResearchAndEngineering_Government_Domestic,2 - Research,3 - Lab,Quincy Joshua Olsen,01-12-2009 00:00,01-06-2011
+Whoopi Daryl Stevens,WDS2197,Whoopi.Daryl.Stevens@dtaa.com,ProductionLineWorker,,1,5 - Manufacturing_Commercial,3 - Assembly,6 - AssemblyDept,Zelda Idona Ross,01-12-2009 00:00,01-06-2011
+Tobias James Meadows,TJM0328,Tobias.James.Meadows@dtaa.com,MechanicalEngineer,,1,6 - Manufacturing_Government,2 - ManufacturingEngineering,,Jane Sarah Barron,01-12-2009 00:00,01-06-2011
+Jessamine Jena Stuart,JJS2973,Jessamine.Jena.Stuart@dtaa.com,Technician,,1,9 - SalesAndMarketing_Government,3 - FieldService,4 - RegionalFieldService,Sarah Lilah Mason,01-12-2009 00:00,01-06-2011
+Ulla Daryl Willis,UDW0487,Ulla.Daryl.Willis@dtaa.com,SoftwareQualityEngineer,Project 43,1,2 - ResearchAndEngineering_Commercial,3 - SoftwareManagement,1 - SQA,Whoopi Aspen Mccarty,01-12-2009 00:00,01-06-2011
+Sydnee Hyacinth Bullock,SHB2106,Sydnee.Hyacinth.Bullock@dtaa.com,MaterialsEngineer,,1,4 - ResearchAndEngineering_Government_Foreign,4 - Engineering,14 - MaterialsEngineering,Michelle Britanney Peters,01-12-2009 00:00,01-06-2011
+Phillip Cody Turner,PCT1234,Phillip.Cody.Turner@dtaa.com,ElectricalEngineer,,1,3 - ResearchAndEngineering_Government_Domestic,3 - SoftwareManagement,6 - EmbeddedSoftware,Scarlet Genevieve Contreras,01-12-2009 00:00,01-11-2010
+Kirby Aiko Vaughan,KAV2926,Kirby.Aiko.Vaughan@dtaa.com,Technician,,1,8 - SalesAndMarketing_Commercial,3 - FieldService,4 - RegionalFieldService,Nolan Jerome Wagner,01-12-2009 00:00,01-06-2011
+Alice Deborah Sawyer,ADS0763,Alice.Deborah.Sawyer@dtaa.com,WebDeveloper,Project 47,1,4 - ResearchAndEngineering_Government_Foreign,3 - SoftwareManagement,4 - WebSoftware,Jared Price Johns,01-12-2009 00:00,01-06-2011
+Sade Kendall Guthrie,SKG1731,Sade.Kendall.Guthrie@dtaa.com,Supervisor,,1,5 - Manufacturing_Commercial,3 - Assembly,5 - Stockroom,Maxwell Deacon Santana,01-12-2009 00:00,01-06-2011
+Imelda Sheila Jimenez,ISJ1479,Imelda.Sheila.Jimenez@dtaa.com,Technician,,1,4 - ResearchAndEngineering_Government_Foreign,4 - Engineering,11 - TestAndEvalualtion,Naida Shellie Barlow,01-12-2009 00:00,01-06-2011
+Charde Anika Gamble,CAG2236,Charde.Anika.Gamble@dtaa.com,ProductionLineWorker,,1,6 - Manufacturing_Government,3 - Assembly,6 - AssemblyDept,Drew Owen Coleman,01-12-2009 00:00,01-01-2011
+Yvonne Kellie Walters,YKW3832,Yvonne.Kellie.Walters@dtaa.com,Manager,Project 91,1,1 - Adminstration,5 - Security,12 - BuildingSecurity,Peter Nicholas Livingston,01-12-2009 00:00,01-06-2011
+Asher Victor Campbell,AVC2328,Asher.Victor.Campbell@dtaa.com,Salesman,,1,9 - SalesAndMarketing_Government,2 - Sales,3 - RegionalSales,Adele Deirdre Guthrie,01-12-2009 00:00,01-06-2011
+Chelsea Scarlet Price,CSP2186,Chelsea.Scarlet.Price@dtaa.com,ProductionLineWorker,,1,5 - Manufacturing_Commercial,3 - Assembly,6 - AssemblyDept,Zelda Idona Ross,01-12-2009 00:00,01-06-2011
+Dominic Benjamin Gonzalez,DBG0477,Dominic.Benjamin.Gonzalez@dtaa.com,Physicist,,1,2 - ResearchAndEngineering_Commercial,2 - Research,1 - Lab,Basil Bruno Tyson,01-12-2009 00:00,01-06-2011
+Hasad Phillip Robbins,HPR2023,Hasad.Phillip.Robbins@dtaa.com,TestEngineer,Project 23,1,3 - ResearchAndEngineering_Government_Domestic,4 - Engineering,16 - TestAndEvalualtion,Elijah Valentine Fuentes,01-12-2009 00:00,01-05-2010
+Hilel Aladdin Rodriquez,HAR3571,Hilel.Aladdin.Rodriquez@dtaa.com,ComputerScientist,,1,3 - ResearchAndEngineering_Government_Domestic,4 - Engineering,25 - SystemsEngineering,Gage Yardley Hester,01-12-2009 00:00,01-10-2010
+Nolan Jelani Merritt,NJM0440,Nolan.Jelani.Merritt@dtaa.com,PurchasingClerk,Project 12,1,10 - PurchasingAndContracts,2 - Pricing,,Halla Ursula Murphy,01-12-2009 00:00,01-06-2011
+Ivan Brock Wood,IBW1779,Ivan.Brock.Wood@dtaa.com,Mathematician,,1,2 - ResearchAndEngineering_Commercial,2 - Research,3 - Lab,Abel Cruz Wiley,01-12-2009 00:00,01-06-2011
+Brody Vernon Bonner,BVB1673,Brody.Vernon.Bonner@dtaa.com,Salesman,,1,9 - SalesAndMarketing_Government,2 - Sales,2 - RegionalSales,Cheryl Brianna Aguirre,01-12-2009 00:00,01-02-2010
+Daria Dahlia Francis,DDF2937,Daria.Dahlia.Francis@dtaa.com,Salesman,,1,9 - SalesAndMarketing_Government,2 - Sales,4 - RegionalSales,Tanisha Chiquita Mullins,01-12-2009 00:00,01-04-2011
+Nina Desiree Howard,NDH3827,Nina.Desiree.Howard@dtaa.com,Technician,,1,9 - SalesAndMarketing_Government,3 - FieldService,6 - RegionalFieldService,Uriah Sean Collins,01-12-2009 00:00,01-06-2011
+Nicolas Luke Sellers,NLS1866,Nicolas.Luke.Sellers@dtaa.com,SystemsEngineer,,1,2 - ResearchAndEngineering_Commercial,4 - Engineering,15 - SystemsEngineering,Salvador Hu Patel,01-12-2009 00:00,01-06-2011
+Medge Kirby Mooney,MKM0647,Medge.Kirby.Mooney@dtaa.com,TechnicalWriter,Project 4,1,3 - ResearchAndEngineering_Government_Domestic,4 - Engineering,1 - Publications,Carly Kaden Berry,01-12-2009 00:00,01-06-2011
+Dylan Carter Rodriguez,DCR1531,Dylan.Carter.Rodriguez@dtaa.com,ProductionLineWorker,,1,5 - Manufacturing_Commercial,3 - Assembly,4 - AssemblyDept,Mark William Horne,01-12-2009 00:00,01-06-2011
+Benjamin Sylvester Brown,BSB3083,Benjamin.Sylvester.Brown@dtaa.com,MechanicalEngineer,,1,2 - ResearchAndEngineering_Commercial,4 - Engineering,22 - MechanicalEngineering,Quinn Madeline Prince,01-12-2009 00:00,01-06-2011
+Stella Lila Mcintyre,SLM1119,Stella.Lila.Mcintyre@dtaa.com,WebDeveloper,Project 7,1,2 - ResearchAndEngineering_Commercial,3 - SoftwareManagement,7 - WebSoftware,Amanda Sydney Decker,01-12-2009 00:00,01-06-2011
+Kim Constance Owens,KCO0269,Kim.Constance.Owens@dtaa.com,MaterialsEngineer,,1,4 - ResearchAndEngineering_Government_Foreign,4 - Engineering,4 - MaterialsEngineering,Keiko Libby Porter,01-12-2009 00:00,01-06-2011
+Heidi Vanna Solis,HVS1143,Heidi.Vanna.Solis@dtaa.com,ElectricalEngineer,,1,2 - ResearchAndEngineering_Commercial,4 - Engineering,8 - ElectricalEngineering,Colin Ignatius Hines,01-12-2009 00:00,01-06-2011
+Julian Reed Rose,JRR0829,Julian.Reed.Rose@dtaa.com,MechanicalEngineer,,1,4 - ResearchAndEngineering_Government_Foreign,4 - Engineering,6 - TestAndEvalualtion,Oprah Gail Webb,01-12-2009 00:00,01-12-2010
+Barclay Mason French,BMF2337,Barclay.Mason.French@dtaa.com,Salesman,,1,9 - SalesAndMarketing_Government,2 - Sales,3 - RegionalSales,Adele Deirdre Guthrie,01-12-2009 00:00,01-06-2011
+Jackson Roth Klein,JRK2707,Jackson.Roth.Klein@dtaa.com,MechanicalEngineer,,1,4 - ResearchAndEngineering_Government_Foreign,4 - Engineering,17 - MechanicalEngineering,Tyler Peter Grimes,01-12-2009 00:00,01-06-2011
+Christine Elaine Christian,CEC1352,Christine.Elaine.Christian@dtaa.com,Scientist,,1,4 - ResearchAndEngineering_Government_Foreign,2 - Research,2 - Lab,Kim Mollie Warren,01-12-2009 00:00,01-06-2011
+Kenyon Driscoll Bean,KDB0266,Kenyon.Driscoll.Bean@dtaa.com,ElectricalEngineer,,1,4 - ResearchAndEngineering_Government_Foreign,4 - Engineering,3 - ElectricalEngineering,Imani Leigh Hardy,01-12-2009 00:00,01-06-2011
+Madonna Kylee Rosales,MKR2138,Madonna.Kylee.Rosales@dtaa.com,TestEngineer,Project 30,1,4 - ResearchAndEngineering_Government_Foreign,4 - Engineering,16 - TestAndEvalualtion,Ifeoma Mechelle Nash,01-12-2009 00:00,01-06-2011
+Aphrodite Lana Smith,ALS3440,Aphrodite.Lana.Smith@dtaa.com,Salesman,,1,9 - SalesAndMarketing_Government,2 - Sales,5 - RegionalSales,Charles Ulric Lynn,01-12-2009 00:00,01-06-2011
+Amos Zane Gardner,AZG2343,Amos.Zane.Gardner@dtaa.com,Technician,Project 68,1,9 - SalesAndMarketing_Government,3 - FieldService,3 - RegionalFieldService,Rhea Lydia Stein,01-12-2009 00:00,01-04-2011
+Russell Joseph Spears,RJS0846,Russell.Joseph.Spears@dtaa.com,StockroomClerk,,1,5 - Manufacturing_Commercial,3 - Assembly,1 - Stockroom,Hammett Zeus Hodge,01-12-2009 00:00,01-06-2011
+Bradley Robert Guthrie,BRG3267,Bradley.Robert.Guthrie@dtaa.com,StockroomClerk,,1,5 - Manufacturing_Commercial,3 - Assembly,9 - Stockroom,Quincy Guy Shannon,01-12-2009 00:00,01-06-2011
+Quinn Neil Walsh,QNW0977,Quinn.Neil.Walsh@dtaa.com,Technician,,1,9 - SalesAndMarketing_Government,3 - FieldService,1 - RegionalFieldService,Sydney Medge Ellis,01-12-2009 00:00,01-06-2011
+Christen Nichole Todd,CNT0946,Christen.Nichole.Todd@dtaa.com,Technician,,1,8 - SalesAndMarketing_Commercial,3 - FieldService,1 - RegionalFieldService,Jessamine Madeson Eaton,01-12-2009 00:00,01-06-2011
+Damon Melvin Reed,DMR2518,Damon.Melvin.Reed@dtaa.com,ComputerScientist,,1,2 - ResearchAndEngineering_Commercial,4 - Engineering,20 - SystemsEngineering,Carter Charles Wells,01-12-2009 00:00,01-06-2011
+Deborah Serina Bryan,DSB0245,Deborah.Serina.Bryan@dtaa.com,AdministrativeAssistant,,1,4 - ResearchAndEngineering_Government_Foreign,4 - Engineering,,Jason Amery Franco,01-12-2009 00:00,01-06-2011
+Lamar Brett Russell,LBR1387,Lamar.Brett.Russell@dtaa.com,ElectricalEngineer,,1,4 - ResearchAndEngineering_Government_Foreign,3 - SoftwareManagement,6 - EmbeddedSoftware,Leah Kerry Stephenson,01-12-2009 00:00,01-06-2011
+Castor Keegan Best,CKB3645,Castor.Keegan.Best@dtaa.com,ProductionLineWorker,,1,5 - Manufacturing_Commercial,3 - Assembly,12 - AssemblyDept,Brynne Camille Whitfield,01-12-2009 00:00,01-06-2011
+Dolan Hamish Gibson,DHG0962,Dolan.Hamish.Gibson@dtaa.com,Salesman,,1,9 - SalesAndMarketing_Government,2 - Sales,1 - RegionalSales,Whoopi Laurel Guy,01-12-2009 00:00,01-06-2011
+Hedy Margaret Reynolds,HMR0098,Hedy.Margaret.Reynolds@dtaa.com,AdministrativeAssistant,,1,2 - ResearchAndEngineering_Commercial,4 - Engineering,1 - Publications,Sonia Francesca Leblanc,01-12-2009 00:00,01-06-2011
+Timon Leo Winters,TLW2668,Timon.Leo.Winters@dtaa.com,Scientist,,1,4 - ResearchAndEngineering_Government_Foreign,2 - Research,4 - Lab,Medge Roary Byers,01-12-2009 00:00,01-06-2011
+Lucius Lucas Huber,LLH3157,Lucius.Lucas.Huber@dtaa.com,ElectricalEngineer,Project 50,1,3 - ResearchAndEngineering_Government_Domestic,4 - Engineering,23 - ElectricalEngineering,Kai Melissa Bradford,01-12-2009 00:00,01-06-2011
+William Nehru Carson,WNC0874,William.Nehru.Carson@dtaa.com,StockroomClerk,,1,6 - Manufacturing_Government,3 - Assembly,1 - Stockroom,Bianca Rebecca Schultz,01-12-2009 00:00,01-08-2010
+Maggie Nomlanga Christensen,MNC0433,Maggie.Nomlanga.Christensen@dtaa.com,AdministrativeAssistant,,1,10 - PurchasingAndContracts,1 - Purchasing,,Brenden Harper Mccray,01-12-2009 00:00,01-06-2011
+Igor Walter Gaines,IWG0058,Igor.Walter.Gaines@dtaa.com,ProjectManager,Project 57,1,2 - ResearchAndEngineering_Commercial,1 - ProjectManagement,,Nolan Isaiah Mason,01-12-2009 00:00,01-06-2011
+Lucian Barrett Monroe,LBM3284,Lucian.Barrett.Monroe@dtaa.com,ProductionLineWorker,,1,5 - Manufacturing_Commercial,3 - Assembly,10 - AssemblyDept,Austin Joel Coleman,01-12-2009 00:00,01-06-2011
+Hammett Zeus Hodge,HZH0297,Hammett.Zeus.Hodge@dtaa.com,Supervisor,,1,5 - Manufacturing_Commercial,3 - Assembly,1 - Stockroom,Maxwell Deacon Santana,01-12-2009 00:00,01-06-2011
+Upton Xander Campbell,UXC1495,Upton.Xander.Campbell@dtaa.com,StockroomClerk,,1,5 - Manufacturing_Commercial,3 - Assembly,3 - Stockroom,Cooper Ali Stuart,01-12-2009 00:00,01-06-2011
+Edan Hector Dudley,EHD1744,Edan.Hector.Dudley@dtaa.com,SecurityGuard,,1,1 - Adminstration,5 - Security,5 - BuildingSecurity,Rose Wilma Nieves,01-12-2009 00:00,01-05-2010
+Kiona Maia Castaneda,KMC2028,Kiona.Maia.Castaneda@dtaa.com,Scientist,,1,4 - ResearchAndEngineering_Government_Foreign,2 - Research,3 - Lab,Lamar Benjamin Johnston,01-12-2009 00:00,01-06-2011
+Howard Wyatt Vasquez,HWV1621,Howard.Wyatt.Vasquez@dtaa.com,Technician,,1,8 - SalesAndMarketing_Commercial,3 - FieldService,2 - RegionalFieldService,Byron Elmo Buchanan,01-12-2009 00:00,01-04-2011
+Evelyn Fiona Cleveland,EFC1153,Evelyn.Fiona.Cleveland@dtaa.com,ElectricalEngineer,,1,2 - ResearchAndEngineering_Commercial,4 - Engineering,8 - ElectricalEngineering,Colin Ignatius Hines,01-12-2009 00:00,01-06-2011
+Christine Glenna Taylor,CGT3148,Christine.Glenna.Taylor@dtaa.com,MechanicalEngineer,,1,3 - ResearchAndEngineering_Government_Domestic,4 - Engineering,22 - MechanicalEngineering,Constance Justine Galloway,01-12-2009 00:00,01-06-2011
+Jescie Kristen Conley,JKC3349,Jescie.Kristen.Conley@dtaa.com,ProductionLineWorker,,1,6 - Manufacturing_Government,3 - Assembly,10 - AssemblyDept,Ira Austin Avery,01-12-2009 00:00,01-06-2011
+Raymond Jarrod Welch,RJW1440,Raymond.Jarrod.Welch@dtaa.com,MaterialsEngineer,,1,4 - ResearchAndEngineering_Government_Foreign,4 - Engineering,9 - MaterialsEngineering,Sloane Jael Small,01-12-2009 00:00,01-06-2011
+Emi Lynn Banks,ELB0033,Emi.Lynn.Banks@dtaa.com,AdministrativeAssistant,,1,1 - Adminstration,5 - Security,,Peter Nicholas Livingston,01-12-2009 00:00,01-06-2011
+Risa Lacy Parker,RLP3268,Risa.Lacy.Parker@dtaa.com,StockroomClerk,,1,5 - Manufacturing_Commercial,3 - Assembly,9 - Stockroom,Quincy Guy Shannon,01-12-2009 00:00,01-06-2011
+Wade Edward Cannon,WEC3721,Wade.Edward.Cannon@dtaa.com,Salesman,,1,8 - SalesAndMarketing_Commercial,2 - Sales,6 - RegionalSales,Randall Orson Rosa,01-12-2009 00:00,01-06-2011
+Carissa Rhonda Joyce,CRJ3070,Carissa.Rhonda.Joyce@dtaa.com,Mathematician,,1,2 - ResearchAndEngineering_Commercial,2 - Research,5 - Lab,Zelda Zelenia Owens,01-12-2009 00:00,01-06-2011
+Wyatt Reed Morrow,WRM0515,Wyatt.Reed.Morrow@dtaa.com,WebDeveloper,Project 75,1,2 - ResearchAndEngineering_Commercial,3 - SoftwareManagement,4 - WebSoftware,Dominic Justin Caldwell,01-12-2009 00:00,01-06-2011
+Zelenia Noelle Goodwin,ZNG3404,Zelenia.Noelle.Goodwin@dtaa.com,Technician,,1,8 - SalesAndMarketing_Commercial,3 - FieldService,5 - RegionalFieldService,John Rahim Reynolds,01-12-2009 00:00,01-06-2011
+Neil Kevin Vang,NKV1451,Neil.Kevin.Vang@dtaa.com,SystemsEngineer,,1,4 - ResearchAndEngineering_Government_Foreign,4 - Engineering,10 - SystemsEngineering,Zenia Basia Whitley,01-12-2009 00:00,01-06-2011
+Guinevere Sonia Bowen,GSB0666,Guinevere.Sonia.Bowen@dtaa.com,MechanicalEngineer,,1,3 - ResearchAndEngineering_Government_Domestic,4 - Engineering,2 - MechanicalEngineering,Grace Jasmine Gamble,01-12-2009 00:00,01-06-2011
+Felix Callum Kemp,FCK3307,Felix.Callum.Kemp@dtaa.com,StockroomClerk,,1,6 - Manufacturing_Government,3 - Assembly,9 - Stockroom,September Hanae Ward,01-12-2009 00:00,01-06-2011
+Rashad Honorato Dixon,RHD0787,Rashad.Honorato.Dixon@dtaa.com,MechanicalEngineer,,1,4 - ResearchAndEngineering_Government_Foreign,4 - Engineering,2 - MechanicalEngineering,Vaughan Dustin Bender,01-12-2009 00:00,01-06-2011
+Mari Faith Lester,MFL0355,Mari.Faith.Lester@dtaa.com,Manager,Project 16,1,7 - Finance,1 - Accounting,,Brady Vincent Cabrera,01-12-2009 00:00,01-06-2011
+Shea Madeline Ochoa,SMO0458,Shea.Madeline.Ochoa@dtaa.com,ITAdmin,Project 20,1,1 - Adminstration,5 - Security,2 - ElectronicSecurity,Carl Garrett Morgan,01-12-2009 00:00,01-06-2011
+Grace MacKensie Fields,GMF1213,Grace.MacKensie.Fields@dtaa.com,Scientist,,1,3 - ResearchAndEngineering_Government_Domestic,2 - Research,2 - Lab,Herman Bert Cook,01-12-2009 00:00,01-06-2011
+Jonathan Neil Rosales,JNR2260,Jonathan.Neil.Rosales@dtaa.com,Salesman,,1,8 - SalesAndMarketing_Commercial,2 - Sales,3 - RegionalSales,Gillian Nelle Holland,01-12-2009 00:00,01-06-2011
+Aiko Aimee Hyde,AAH0721,Aiko.Aimee.Hyde@dtaa.com,Physicist,,1,4 - ResearchAndEngineering_Government_Foreign,2 - Research,1 - Lab,Jonathan Laith Casey,01-12-2009 00:00,01-06-2011
+Oleg Reece Barton,ORB2880,Oleg.Reece.Barton@dtaa.com,Salesman,,1,8 - SalesAndMarketing_Commercial,2 - Sales,4 - RegionalSales,Heidi Cara Schmidt,01-12-2009 00:00,01-06-2011
+Bo Xerxes Garrett,BXG3763,Bo.Xerxes.Garrett@dtaa.com,Technician,,1,8 - SalesAndMarketing_Commercial,3 - FieldService,6 - RegionalFieldService,Patience Montana Horton,01-12-2009 00:00,01-06-2011
+Brady Kenyon Fuller,BKF0427,Brady.Kenyon.Fuller@dtaa.com,Technician,Project 47,1,9 - SalesAndMarketing_Government,3 - FieldService,1 - RegionalFieldService,Sydney Medge Ellis,01-12-2009 00:00,01-06-2011
+Carter Charles Wells,CCW2381,Carter.Charles.Wells@dtaa.com,ChiefEngineer,,1,2 - ResearchAndEngineering_Commercial,4 - Engineering,20 - SystemsEngineering,Ursa Melinda Bentley,01-12-2009 00:00,01-06-2011
+Cruz Xander Burke,CXB2183,Cruz.Xander.Burke@dtaa.com,ProductionLineWorker,,1,5 - Manufacturing_Commercial,3 - Assembly,6 - AssemblyDept,Zelda Idona Ross,01-12-2009 00:00,01-06-2011
+Michael Darius Perry,MDP0161,Michael.Darius.Perry@dtaa.com,ElectricalEngineer,,1,3 - ResearchAndEngineering_Government_Domestic,3 - SoftwareManagement,3 - EmbeddedSoftware,Jeanette Macey Simpson,01-12-2009 00:00,01-06-2011
+Jermaine Nathan Patton,JNP1240,Jermaine.Nathan.Patton@dtaa.com,ElectricalEngineer,,1,3 - ResearchAndEngineering_Government_Domestic,3 - SoftwareManagement,6 - EmbeddedSoftware,Scarlet Genevieve Contreras,01-12-2009 00:00,01-06-2010
+Albert Nicolas Morales,ANM0564,Albert.Nicolas.Morales@dtaa.com,SystemsEngineer,,1,2 - ResearchAndEngineering_Commercial,4 - Engineering,5 - SystemsEngineering,Dora Aretha Macdonald,01-12-2009 00:00,01-06-2011
+McKenzie Carly Schultz,MCS0512,McKenzie.Carly.Schultz@dtaa.com,WebDeveloper,,1,2 - ResearchAndEngineering_Commercial,3 - SoftwareManagement,4 - WebSoftware,Dominic Justin Caldwell,01-12-2009 00:00,01-06-2011
+Dominique Keiko Dawson,DKD2409,Dominique.Keiko.Dawson@dtaa.com,SecurityGuard,,1,1 - Adminstration,5 - Security,7 - BuildingSecurity,Armand Myles Jimenez,01-12-2009 00:00,01-11-2010
+Shannon Wendy Ruiz,SWR3808,Shannon.Wendy.Ruiz@dtaa.com,Technician,,1,9 - SalesAndMarketing_Government,3 - FieldService,6 - RegionalFieldService,Uriah Sean Collins,01-12-2009 00:00,01-06-2011
+Chandler William Alvarez,CWA2549,Chandler.William.Alvarez@dtaa.com,Technician,Project 32,1,2 - ResearchAndEngineering_Commercial,4 - Engineering,21 - TestAndEvalualtion,Rebecca Stephanie Edwards,01-12-2009 00:00,01-09-2010
+Bethany Dora Koch,BDK0854,Bethany.Dora.Koch@dtaa.com,ProductionLineWorker,,1,5 - Manufacturing_Commercial,3 - Assembly,2 - AssemblyDept,August Kasimir Solis,01-12-2009 00:00,01-06-2011
+Beatrice Brenna Conner,BBC3733,Beatrice.Brenna.Conner@dtaa.com,Salesman,,1,8 - SalesAndMarketing_Commercial,2 - Sales,6 - RegionalSales,Randall Orson Rosa,01-12-2009 00:00,01-06-2011
+Kevin Hop Patel,KHP1043,Kevin.Hop.Patel@dtaa.com,SecurityGuard,,1,1 - Adminstration,5 - Security,3 - BuildingSecurity,Octavia Iris Parrish,01-12-2009 00:00,01-06-2011
+Anika Nita Cortez,ANC1950,Anika.Nita.Cortez@dtaa.com,MechanicalEngineer,,1,3 - ResearchAndEngineering_Government_Domestic,4 - Engineering,12 - MechanicalEngineering,Lisandra Inez Myers,01-12-2009 00:00,01-06-2011
+Illiana Simone Stevens,ISS0949,Illiana.Simone.Stevens@dtaa.com,Salesman,,1,9 - SalesAndMarketing_Government,2 - Sales,1 - RegionalSales,Whoopi Laurel Guy,01-12-2009 00:00,01-06-2011
+Alden Elliott Holden,AEH0187,Alden.Elliott.Holden@dtaa.com,ElectricalEngineer,Project 61,1,3 - ResearchAndEngineering_Government_Domestic,4 - Engineering,3 - ElectricalEngineering,Xantha Imani Waters,01-12-2009 00:00,01-03-2011
+Martin David Dennis,MDD1920,Martin.David.Dennis@dtaa.com,ComputerProgrammer,,1,3 - ResearchAndEngineering_Government_Domestic,3 - SoftwareManagement,8 - DesktopSoftware,Dora Tallulah Tran,01-12-2009 00:00,01-06-2011
+Dora Aretha Macdonald,DAM0096,Dora.Aretha.Macdonald@dtaa.com,ChiefEngineer,,1,2 - ResearchAndEngineering_Commercial,4 - Engineering,5 - SystemsEngineering,Ursa Melinda Bentley,01-12-2009 00:00,01-06-2011
+Rhoda Avye Irwin,RAI1483,Rhoda.Avye.Irwin@dtaa.com,TestEngineer,Project 48,1,4 - ResearchAndEngineering_Government_Foreign,4 - Engineering,11 - TestAndEvalualtion,Naida Shellie Barlow,01-12-2009 00:00,01-06-2011
+Ursa Kelsey Cleveland,UKC1192,Ursa.Kelsey.Cleveland@dtaa.com,TestEngineer,Project 29,1,2 - ResearchAndEngineering_Commercial,4 - Engineering,11 - TestAndEvalualtion,Dexter Ethan Farley,01-12-2009 00:00,01-06-2011
+Seth Isaiah Spence,SIS3576,Seth.Isaiah.Spence@dtaa.com,Mathematician,,1,4 - ResearchAndEngineering_Government_Foreign,2 - Research,6 - Lab,Latifah Germane Schwartz,01-12-2009 00:00,01-06-2011
+Quinlan Joshua Fleming,QJF3038,Quinlan.Joshua.Fleming@dtaa.com,ITAdmin,Project 28,1,1 - Adminstration,5 - Security,10 - ElectronicSecurity,Lois Rhonda Snow,01-12-2009 00:00,01-06-2011
+Dean Tucker Walters,DTW1276,Dean.Tucker.Walters@dtaa.com,MechanicalEngineer,,1,3 - ResearchAndEngineering_Government_Domestic,4 - Engineering,7 - MechanicalEngineering,Akeem Timothy Manning,01-12-2009 00:00,01-06-2011
+Kuame Alvin Henry,KAH2398,Kuame.Alvin.Henry@dtaa.com,Supervisor,,1,5 - Manufacturing_Commercial,3 - Assembly,8 - AssemblyDept,Maxwell Deacon Santana,01-12-2009 00:00,01-06-2011
+Lucy Piper Church,LPC2011,Lucy.Piper.Church@dtaa.com,TestEngineer,Project 44,1,3 - ResearchAndEngineering_Government_Domestic,4 - Engineering,16 - TestAndEvalualtion,Elijah Valentine Fuentes,01-12-2009 00:00,01-06-2011
+Emery Wylie Adams,EWA1486,Emery.Wylie.Adams@dtaa.com,StockroomClerk,,1,5 - Manufacturing_Commercial,3 - Assembly,3 - Stockroom,Cooper Ali Stuart,01-12-2009 00:00,01-06-2011
+Halla Sybil Howe,HSH0292,Halla.Sybil.Howe@dtaa.com,MechanicalEngineer,,1,5 - Manufacturing_Commercial,2 - ManufacturingEngineering,,Palmer Marvin Gibbs,01-12-2009 00:00,01-06-2011
+Palmer Carson Myers,PCM0609,Palmer.Carson.Myers@dtaa.com,SoftwareQualityEngineer,Project 10,1,3 - ResearchAndEngineering_Government_Domestic,3 - SoftwareManagement,1 - SQA,Ann Tamekah Daniels,01-12-2009 00:00,01-06-2011
+Carly Kaden Berry,CKB0169,Carly.Kaden.Berry@dtaa.com,Manager,Project 46,1,3 - ResearchAndEngineering_Government_Domestic,4 - Engineering,1 - Publications,Zahir Byron Wells,01-12-2009 00:00,01-06-2011
+Stacy Julie Waller,SJW3131,Stacy.Julie.Waller@dtaa.com,Mathematician,,1,3 - ResearchAndEngineering_Government_Domestic,2 - Research,5 - Lab,Bethany Diana Jordan,01-12-2009 00:00,01-06-2011
+Eagan Kane Cervantes,EKC3706,Eagan.Kane.Cervantes@dtaa.com,ProductionLineWorker,,1,6 - Manufacturing_Government,3 - Assembly,12 - AssemblyDept,Melissa Laura Cardenas,01-12-2009 00:00,01-06-2011
+Vielka Claire Velasquez,VCV1353,Vielka.Claire.Velasquez@dtaa.com,Scientist,,1,4 - ResearchAndEngineering_Government_Foreign,2 - Research,2 - Lab,Kim Mollie Warren,01-12-2009 00:00,01-06-2011
+Hasad Jonas Wright,HJW2646,Hasad.Jonas.Wright@dtaa.com,TestEngineer,Project 63,1,3 - ResearchAndEngineering_Government_Domestic,4 - Engineering,21 - TestAndEvalualtion,Dillon Josiah Roy,01-12-2009 00:00,01-06-2011
+Brady Quincy Vazquez,BQV1308,Brady.Quincy.Vazquez@dtaa.com,SystemsEngineer,,1,3 - ResearchAndEngineering_Government_Domestic,4 - Engineering,10 - SystemsEngineering,Zachery Hayes Fuller,01-12-2009 00:00,01-06-2011
+Lani Francesca Robinson,LFR0075,Lani.Francesca.Robinson@dtaa.com,SoftwareQualityEngineer,Project 23,1,2 - ResearchAndEngineering_Commercial,3 - SoftwareManagement,1 - SQA,Whoopi Aspen Mccarty,01-12-2009 00:00,01-06-2011
+Camilla Amanda Osborn,CAO3117,Camilla.Amanda.Osborn@dtaa.com,HardwareEngineer,,1,2 - ResearchAndEngineering_Commercial,4 - Engineering,24 - SystemsEngineering,Hop Alfonso Palmer,01-12-2009 00:00,01-06-2011
+Indigo Minerva Puckett,IMP0960,Indigo.Minerva.Puckett@dtaa.com,Salesman,,1,9 - SalesAndMarketing_Government,2 - Sales,1 - RegionalSales,Whoopi Laurel Guy,01-12-2009 00:00,01-06-2011
+Dexter Edward Nieves,DEN0236,Dexter.Edward.Nieves@dtaa.com,SoftwareEngineer,Project 60,1,4 - ResearchAndEngineering_Government_Foreign,3 - SoftwareManagement,2 - DesktopSoftware,Andrew Tobias Hoover,01-12-2009 00:00,01-06-2011
+Hamilton Hyatt Kirkland,HHK0652,Hamilton.Hyatt.Kirkland@dtaa.com,TechnicalWriter,Project 2,1,3 - ResearchAndEngineering_Government_Domestic,4 - Engineering,1 - Publications,Carly Kaden Berry,01-12-2009 00:00,01-06-2011
+Dai Neve Hutchinson,DNH0308,Dai.Neve.Hutchinson@dtaa.com,ProductionLineWorker,,1,5 - Manufacturing_Commercial,3 - Assembly,2 - AssemblyDept,August Kasimir Solis,01-12-2009 00:00,01-06-2011
+Fallon Holly Adkins,FHA3387,Fallon.Holly.Adkins@dtaa.com,Technician,,1,8 - SalesAndMarketing_Commercial,3 - FieldService,5 - RegionalFieldService,John Rahim Reynolds,01-12-2009 00:00,01-06-2011
+Moana Tatum Cleveland,MTC0855,Moana.Tatum.Cleveland@dtaa.com,ProductionLineWorker,,1,5 - Manufacturing_Commercial,3 - Assembly,2 - AssemblyDept,August Kasimir Solis,01-12-2009 00:00,01-06-2011
+Fitzgerald Melvin Neal,FMN0013,Fitzgerald.Melvin.Neal@dtaa.com,AdministrativeAssistant,,1,1 - Adminstration,,,Tallulah Leslie Keith,01-12-2009 00:00,01-06-2011
+Daryl Rana Bentley,DRB0202,Daryl.Rana.Bentley@dtaa.com,TestEngineer,Project 57,1,3 - ResearchAndEngineering_Government_Domestic,4 - Engineering,6 - TestAndEvalualtion,Dana Christen Wilkins,01-12-2009 00:00,01-06-2011
+Darryl Marcia Wright,DMW2128,Darryl.Marcia.Wright@dtaa.com,HardwareEngineer,,1,4 - ResearchAndEngineering_Government_Foreign,4 - Engineering,15 - SystemsEngineering,Leo Travis Rojas,01-12-2009 00:00,01-06-2011
+Odysseus Kasper Ferrell,OKF2007,Odysseus.Kasper.Ferrell@dtaa.com,SystemsEngineer,,1,3 - ResearchAndEngineering_Government_Domestic,4 - Engineering,15 - SystemsEngineering,Reese Hoyt Beck,01-12-2009 00:00,01-06-2011
+Tanek Allistair Waller,TAW2664,Tanek.Allistair.Waller@dtaa.com,Scientist,,1,4 - ResearchAndEngineering_Government_Foreign,2 - Research,4 - Lab,Medge Roary Byers,01-12-2009 00:00,01-06-2011
+Carlos Armando Mcclure,CAM1323,Carlos.Armando.Mcclure@dtaa.com,SystemsEngineer,,1,3 - ResearchAndEngineering_Government_Domestic,4 - Engineering,10 - SystemsEngineering,Zachery Hayes Fuller,01-12-2009 00:00,01-06-2011
+Jonah Chester Rowe,JCR1536,Jonah.Chester.Rowe@dtaa.com,StockroomClerk,,1,6 - Manufacturing_Government,3 - Assembly,3 - Stockroom,Brianna Ann Webster,01-12-2009 00:00,01-06-2011
+Honorato Dalton Larson,HDL2297,Honorato.Dalton.Larson@dtaa.com,Technician,,1,8 - SalesAndMarketing_Commercial,3 - FieldService,3 - RegionalFieldService,Eric Macaulay Sanchez,01-12-2009 00:00,01-06-2011
+Sawyer Cole Good,SCG2695,Sawyer.Cole.Good@dtaa.com,MechanicalEngineer,,1,4 - ResearchAndEngineering_Government_Foreign,4 - Engineering,17 - MechanicalEngineering,Tyler Peter Grimes,01-12-2009 00:00,01-06-2011
+Summer Kimberly Barrett,SKB3336,Summer.Kimberly.Barrett@dtaa.com,ProductionLineWorker,,1,6 - Manufacturing_Government,3 - Assembly,10 - AssemblyDept,Ira Austin Avery,01-12-2009 00:00,01-06-2011
+Connor Tobias Preston,CTP2225,Connor.Tobias.Preston@dtaa.com,ProductionLineWorker,,1,6 - Manufacturing_Government,3 - Assembly,6 - AssemblyDept,Drew Owen Coleman,01-12-2009 00:00,01-05-2011
+Myles Benjamin Carney,MBC0803,Myles.Benjamin.Carney@dtaa.com,MaterialsEngineer,,1,4 - ResearchAndEngineering_Government_Foreign,4 - Engineering,4 - MaterialsEngineering,Keiko Libby Porter,01-12-2009 00:00,01-06-2011
+Cally Haley Butler,CHB1062,Cally.Haley.Butler@dtaa.com,ITAdmin,,1,1 - Adminstration,5 - Security,4 - ElectronicSecurity,Timon Duncan Harrison,01-12-2009 00:00,01-06-2011
+Nicolas Brady Talley,NBT3447,Nicolas.Brady.Talley@dtaa.com,Technician,,1,9 - SalesAndMarketing_Government,3 - FieldService,5 - RegionalFieldService,Hedy Kristen Mcfadden,01-12-2009 00:00,01-06-2011
+TaShya Genevieve Workman,TGW2782,TaShya.Genevieve.Workman@dtaa.com,StockroomClerk,,1,5 - Manufacturing_Commercial,3 - Assembly,7 - Stockroom,Stephen Tanek Kirkland,01-12-2009 00:00,01-06-2011
+Thane Erich Cunningham,TEC3006,Thane.Erich.Cunningham@dtaa.com,ChiefEngineer,,1,4 - ResearchAndEngineering_Government_Foreign,4 - Engineering,22 - MechanicalEngineering,Jason Amery Franco,01-12-2009 00:00,01-06-2011
+Tanek William Harrison,TWH1178,Tanek.William.Harrison@dtaa.com,ElectricalEngineer,,1,2 - ResearchAndEngineering_Commercial,4 - Engineering,10 - SystemsEngineering,Chandler Quamar Cantrell,01-12-2009 00:00,01-06-2011
+Skyler Gisela Vincent,SGV2780,Skyler.Gisela.Vincent@dtaa.com,StockroomClerk,,1,5 - Manufacturing_Commercial,3 - Assembly,7 - Stockroom,Stephen Tanek Kirkland,01-12-2009 00:00,01-06-2011
+Tate Addison Norton,TAN2642,Tate.Addison.Norton@dtaa.com,ComputerScientist,Project 40,1,3 - ResearchAndEngineering_Government_Domestic,4 - Engineering,20 - SystemsEngineering,Bernard Bevis Foley,01-12-2009 00:00,01-02-2011
+Chantale Gisela Barber,CGB3928,Chantale.Gisela.Barber@dtaa.com,ProductionLineWorker,,1,5 - Manufacturing_Commercial,3 - Assembly,14 - AssemblyDept,Keegan Noah Riggs,01-12-2009 00:00,01-06-2011
+Mari Breanna Henderson,MBH3427,Mari.Breanna.Henderson@dtaa.com,Salesman,,1,9 - SalesAndMarketing_Government,2 - Sales,5 - RegionalSales,Charles Ulric Lynn,01-12-2009 00:00,01-06-2011
+Wylie Nasim Reyes,WNR0661,Wylie.Nasim.Reyes@dtaa.com,MechanicalEngineer,,1,3 - ResearchAndEngineering_Government_Domestic,4 - Engineering,2 - MechanicalEngineering,Grace Jasmine Gamble,01-12-2009 00:00,01-06-2011
+Lysandra Madeson Armstrong,LMA3676,Lysandra.Madeson.Armstrong@dtaa.com,StockroomClerk,,1,6 - Manufacturing_Government,3 - Assembly,11 - Stockroom,Carlos Tanek Buchanan,01-12-2009 00:00,01-06-2011
+Elliott Samuel Salazar,ESS3318,Elliott.Samuel.Salazar@dtaa.com,StockroomClerk,,1,6 - Manufacturing_Government,3 - Assembly,9 - Stockroom,September Hanae Ward,01-12-2009 00:00,01-06-2011
+Lars Ferris Clark,LFC2015,Lars.Ferris.Clark@dtaa.com,MechanicalEngineer,,1,3 - ResearchAndEngineering_Government_Domestic,4 - Engineering,16 - TestAndEvalualtion,Elijah Valentine Fuentes,01-12-2009 00:00,01-06-2011
+Jackson Valentine Stephenson,JVS2308,Jackson.Valentine.Stephenson@dtaa.com,Technician,Project 23,1,8 - SalesAndMarketing_Commercial,3 - FieldService,3 - RegionalFieldService,Eric Macaulay Sanchez,01-12-2009 00:00,01-06-2011
+Damon Richard Mullen,DRM2927,Damon.Richard.Mullen@dtaa.com,Technician,,1,8 - SalesAndMarketing_Commercial,3 - FieldService,4 - RegionalFieldService,Nolan Jerome Wagner,01-12-2009 00:00,01-06-2011
+Gwendolyn Kaye Guerra,GKG3414,Gwendolyn.Kaye.Guerra@dtaa.com,Salesman,,1,9 - SalesAndMarketing_Government,2 - Sales,5 - RegionalSales,Charles Ulric Lynn,01-12-2009 00:00,01-06-2011
+Jonah Chase Figueroa,JCF0800,Jonah.Chase.Figueroa@dtaa.com,ElectricalEngineer,Project 38,1,4 - ResearchAndEngineering_Government_Foreign,4 - Engineering,3 - ElectricalEngineering,Imani Leigh Hardy,01-12-2009 00:00,01-02-2010
+Noelani Madaline Miles,NMM1844,Noelani.Madaline.Miles@dtaa.com,ElectricalEngineer,,1,2 - ResearchAndEngineering_Commercial,4 - Engineering,13 - ElectricalEngineering,Cole Nicolas Knight,01-12-2009 00:00,01-08-2010
+Asher Fletcher Ballard,AFB0904,Asher.Fletcher.Ballard@dtaa.com,ProductionLineWorker,,1,6 - Manufacturing_Government,3 - Assembly,2 - AssemblyDept,Mona Jolene Frye,01-12-2009 00:00,01-06-2011
+Florence Giselle Neal,FGN0375,Florence.Giselle.Neal@dtaa.com,Manager,Project 22,1,8 - SalesAndMarketing_Commercial,2 - Sales,1 - RegionalSales,Nathaniel Paul Klein,01-12-2009 00:00,01-06-2011
+Evelyn Stacy Higgins,ESH2077,Evelyn.Stacy.Higgins@dtaa.com,MechanicalEngineer,,1,4 - ResearchAndEngineering_Government_Foreign,4 - Engineering,12 - MechanicalEngineering,George Guy Hayden,01-12-2009 00:00,01-06-2011
+Troy Hayes Massey,THM1021,Troy.Hayes.Massey@dtaa.com,Manager,Project 6,1,8 - SalesAndMarketing_Commercial,2 - Sales,2 - RegionalSales,Nathaniel Paul Klein,01-12-2009 00:00,01-06-2011
+Travis Gregory Conrad,TGC1489,Travis.Gregory.Conrad@dtaa.com,StockroomClerk,,1,5 - Manufacturing_Commercial,3 - Assembly,3 - Stockroom,Cooper Ali Stuart,01-12-2009 00:00,01-06-2011
+Xanthus Keaton Ray,XKR2059,Xanthus.Keaton.Ray@dtaa.com,WebDeveloper,Project 59,1,4 - ResearchAndEngineering_Government_Foreign,3 - SoftwareManagement,9 - WebSoftware,Amery Rahim Chaney,01-12-2009 00:00,01-06-2011
+Brielle Aubrey Oneill,BAO2928,Brielle.Aubrey.Oneill@dtaa.com,Technician,,1,8 - SalesAndMarketing_Commercial,3 - FieldService,4 - RegionalFieldService,Nolan Jerome Wagner,01-12-2009 00:00,01-12-2010
+Mara Joy Huber,MJH3822,Mara.Joy.Huber@dtaa.com,Technician,,1,9 - SalesAndMarketing_Government,3 - FieldService,6 - RegionalFieldService,Uriah Sean Collins,01-12-2009 00:00,01-06-2011
+Jonathan Acton Wilkinson,JAW0551,Jonathan.Acton.Wilkinson@dtaa.com,ElectricalEngineer,,1,2 - ResearchAndEngineering_Commercial,4 - Engineering,3 - ElectricalEngineering,Fredericka Kessie Stein,01-12-2009 00:00,01-01-2011
+Justina Lois Mcdowell,JLM3847,Justina.Lois.Mcdowell@dtaa.com,NursePractitioner,,1,1 - Adminstration,4 - Safety,7 - Medical,Lev Myles Harrington,01-12-2009 00:00,01-08-2010
+Sarah Cleo Hubbard,SCH1013,Sarah.Cleo.Hubbard@dtaa.com,ChiefEngineer,,1,4 - ResearchAndEngineering_Government_Foreign,4 - Engineering,8 - ElectricalEngineering,Jason Amery Franco,01-12-2009 00:00,01-06-2011
+Jacob Benedict Daniels,JBD3707,Jacob.Benedict.Daniels@dtaa.com,ProductionLineWorker,,1,6 - Manufacturing_Government,3 - Assembly,12 - AssemblyDept,Melissa Laura Cardenas,01-12-2009 00:00,01-06-2011
+Shaine Dorothy Woodard,SDW0370,Shaine.Dorothy.Woodard@dtaa.com,Director,,1,8 - SalesAndMarketing_Commercial,3 - FieldService,,Caesar Moses Shelton,01-12-2009 00:00,01-06-2011
+Piper Cassidy Armstrong,PCA3344,Piper.Cassidy.Armstrong@dtaa.com,ProductionLineWorker,,1,6 - Manufacturing_Government,3 - Assembly,10 - AssemblyDept,Ira Austin Avery,01-12-2009 00:00,01-06-2011
+Hiroko Tana Christian,HTC1750,Hiroko.Tana.Christian@dtaa.com,SecurityGuard,,1,1 - Adminstration,5 - Security,5 - BuildingSecurity,Rose Wilma Nieves,01-12-2009 00:00,01-06-2011
+Chiquita Laurel Gibbs,CLG3616,Chiquita.Laurel.Gibbs@dtaa.com,StockroomClerk,,1,5 - Manufacturing_Commercial,3 - Assembly,11 - Stockroom,Rafael Jeremy Sellers,01-12-2009 00:00,01-06-2011
+Robin Chava Hayden,RCH3740,Robin.Chava.Hayden@dtaa.com,Salesman,,1,8 - SalesAndMarketing_Commercial,2 - Sales,6 - RegionalSales,Randall Orson Rosa,01-12-2009 00:00,01-06-2011
+Wynter Nadine Rowland,WNR0091,Wynter.Nadine.Rowland@dtaa.com,AdministrativeAssistant,Project 10,1,2 - ResearchAndEngineering_Commercial,4 - Engineering,,Ursa Melinda Bentley,01-12-2009 00:00,01-06-2011
+Joshua Malik Grant,JMG3365,Joshua.Malik.Grant@dtaa.com,Salesman,,1,8 - SalesAndMarketing_Commercial,2 - Sales,5 - RegionalSales,Otto Alexander Wilkins,01-12-2009 00:00,01-06-2011
+Fritz Quentin Gilbert,FQG2974,Fritz.Quentin.Gilbert@dtaa.com,Technician,,1,9 - SalesAndMarketing_Government,3 - FieldService,4 - RegionalFieldService,Sarah Lilah Mason,01-12-2009 00:00,01-06-2011
+Ira Merrill Mcintyre,IMM3253,Ira.Merrill.Mcintyre@dtaa.com,StockroomClerk,,1,5 - Manufacturing_Commercial,3 - Assembly,9 - Stockroom,Quincy Guy Shannon,01-12-2009 00:00,01-06-2011
+Thor Addison Hester,TAH0933,Thor.Addison.Hester@dtaa.com,Technician,,1,8 - SalesAndMarketing_Commercial,3 - FieldService,1 - RegionalFieldService,Jessamine Madeson Eaton,01-12-2009 00:00,01-06-2011
+Illana Tashya Kirkland,ITK2781,Illana.Tashya.Kirkland@dtaa.com,StockroomClerk,,1,5 - Manufacturing_Commercial,3 - Assembly,7 - Stockroom,Stephen Tanek Kirkland,01-12-2009 00:00,01-06-2011
+Ishmael Octavius Rowe,IOR0152,Ishmael.Octavius.Rowe@dtaa.com,SoftwareQualityEngineer,Project 36,1,3 - ResearchAndEngineering_Government_Domestic,3 - SoftwareManagement,1 - SQA,Ann Tamekah Daniels,01-12-2009 00:00,01-06-2011
+Vernon Theodore Key,VTK2978,Vernon.Theodore.Key@dtaa.com,Technician,,1,9 - SalesAndMarketing_Government,3 - FieldService,4 - RegionalFieldService,Sarah Lilah Mason,01-12-2009 00:00,01-06-2011
+Kelsey Autumn Curry,KAC2449,Kelsey.Autumn.Curry@dtaa.com,Physicist,,1,2 - ResearchAndEngineering_Commercial,2 - Research,4 - Lab,Vera Kessie Marsh,01-12-2009 00:00,01-06-2011
+James Ulric Hayden,JUH3378,James.Ulric.Hayden@dtaa.com,Salesman,,1,8 - SalesAndMarketing_Commercial,2 - Sales,5 - RegionalSales,Otto Alexander Wilkins,01-12-2009 00:00,01-06-2011
+Keith Kelly Duran,KKD1980,Keith.Kelly.Duran@dtaa.com,MaterialsEngineer,,1,3 - ResearchAndEngineering_Government_Domestic,4 - Engineering,14 - MaterialsEngineering,Yasir Davis Moore,01-12-2009 00:00,01-06-2011
+Drake Rafael Joseph,DRJ0794,Drake.Rafael.Joseph@dtaa.com,ElectricalEngineer,,1,4 - ResearchAndEngineering_Government_Foreign,4 - Engineering,3 - ElectricalEngineering,Imani Leigh Hardy,01-12-2009 00:00,01-06-2011
+Jonathan Xavier Powers,JXP3801,Jonathan.Xavier.Powers@dtaa.com,Technician,,1,9 - SalesAndMarketing_Government,3 - FieldService,6 - RegionalFieldService,Uriah Sean Collins,01-12-2009 00:00,01-06-2011
+Keegan Vernon Day,KVD2453,Keegan.Vernon.Day@dtaa.com,Mathematician,,1,2 - ResearchAndEngineering_Commercial,2 - Research,4 - Lab,Vera Kessie Marsh,01-12-2009 00:00,01-06-2011
+Karyn Sheila Velez,KSV2881,Karyn.Sheila.Velez@dtaa.com,Salesman,,1,8 - SalesAndMarketing_Commercial,2 - Sales,4 - RegionalSales,Heidi Cara Schmidt,01-12-2009 00:00,01-06-2011
+Vivian Quintessa Stokes,VQS3246,Vivian.Quintessa.Stokes@dtaa.com,SystemsEngineer,,1,4 - ResearchAndEngineering_Government_Foreign,4 - Engineering,24 - SystemsEngineering,Oliver Brock Howe,01-12-2009 00:00,01-06-2011
+Xantha Charissa Graves,XCG2316,Xantha.Charissa.Graves@dtaa.com,Salesman,Project 11,1,9 - SalesAndMarketing_Government,2 - Sales,3 - RegionalSales,Adele Deirdre Guthrie,01-12-2009 00:00,01-11-2010
+Jack Asher Scott,JAS0353,Jack.Asher.Scott@dtaa.com,Engineer,Project 39,1,6 - Manufacturing_Government,4 - QualityControl,,Ulric Channing Gross,01-12-2009 00:00,01-06-2011
+Uta Stephanie Dunlap,USD0600,Uta.Stephanie.Dunlap@dtaa.com,Physicist,,1,3 - ResearchAndEngineering_Government_Domestic,2 - Research,1 - Lab,Charlotte Ramona Maxwell,01-12-2009 00:00,01-06-2011
+Finn Cairo Schroeder,FCS2824,Finn.Cairo.Schroeder@dtaa.com,StockroomClerk,,1,6 - Manufacturing_Government,3 - Assembly,7 - Stockroom,Britanney Ursa Shepard,01-12-2009 00:00,01-06-2011
+Quentin Ciaran Dickerson,QCD0386,Quentin.Ciaran.Dickerson@dtaa.com,AdministrativeAssistant,,1,8 - SalesAndMarketing_Commercial,3 - FieldService,,Shaine Dorothy Woodard,01-12-2009 00:00,01-06-2011
+Fay Marny Sharp,FMS3285,Fay.Marny.Sharp@dtaa.com,ProductionLineWorker,,1,5 - Manufacturing_Commercial,3 - Assembly,10 - AssemblyDept,Austin Joel Coleman,01-12-2009 00:00,01-06-2011
+Nissim Reuben Nichols,NRN1312,Nissim.Reuben.Nichols@dtaa.com,SystemsEngineer,,1,3 - ResearchAndEngineering_Government_Domestic,4 - Engineering,10 - SystemsEngineering,Zachery Hayes Fuller,01-12-2009 00:00,01-06-2011
+Urielle Indira Martinez,UIM2818,Urielle.Indira.Martinez@dtaa.com,ProductionLineWorker,,1,5 - Manufacturing_Commercial,3 - Assembly,8 - AssemblyDept,Kuame Alvin Henry,01-12-2009 00:00,01-06-2011
+Blair Barry Harmon,BBH1056,Blair.Barry.Harmon@dtaa.com,ITAdmin,,1,1 - Adminstration,5 - Security,4 - ElectronicSecurity,Timon Duncan Harrison,01-12-2009 00:00,01-06-2011
+Kuame Tyler Compton,KTC0474,Kuame.Tyler.Compton@dtaa.com,Mathematician,,1,2 - ResearchAndEngineering_Commercial,2 - Research,1 - Lab,Basil Bruno Tyson,01-12-2009 00:00,01-06-2011
+Eric Robert Odonnell,ERO2454,Eric.Robert.Odonnell@dtaa.com,Mathematician,,1,2 - ResearchAndEngineering_Commercial,2 - Research,4 - Lab,Vera Kessie Marsh,01-12-2009 00:00,01-06-2011
+Teegan Kylee Calderon,TKC0514,Teegan.Kylee.Calderon@dtaa.com,SoftwareDeveloper,Project 55,1,2 - ResearchAndEngineering_Commercial,3 - SoftwareManagement,4 - WebSoftware,Dominic Justin Caldwell,01-12-2009 00:00,01-06-2011
+Nelle Audra Rivers,NAR1527,Nelle.Audra.Rivers@dtaa.com,ProductionLineWorker,,1,5 - Manufacturing_Commercial,3 - Assembly,4 - AssemblyDept,Mark William Horne,01-12-2009 00:00,01-06-2011
+John Hoyt Petersen,JHP1799,John.Hoyt.Petersen@dtaa.com,ComputerProgrammer,,1,2 - ResearchAndEngineering_Commercial,3 - SoftwareManagement,8 - DesktopSoftware,Lucius Orlando Patton,01-12-2009 00:00,01-06-2011
+Wade Lucas Casey,WLC0115,Wade.Lucas.Casey@dtaa.com,MaterialsEngineer,,1,2 - ResearchAndEngineering_Commercial,4 - Engineering,4 - MaterialsEngineering,Rama Veda Reyes,01-12-2009 00:00,01-06-2011
+Brody Nicolas Sweet,BNS3233,Brody.Nicolas.Sweet@dtaa.com,ComputerScientist,,1,4 - ResearchAndEngineering_Government_Foreign,4 - Engineering,24 - SystemsEngineering,Oliver Brock Howe,01-12-2009 00:00,01-06-2011
+Sierra Clio Mcknight,SCM0778,Sierra.Clio.Mcknight@dtaa.com,TechnicalWriter,Project 13,1,4 - ResearchAndEngineering_Government_Foreign,4 - Engineering,1 - Publications,Fuller Taylor Spears,01-12-2009 00:00,01-06-2011
+Nerea Erin Cabrera,NEC2446,Nerea.Erin.Cabrera@dtaa.com,Mathematician,,1,2 - ResearchAndEngineering_Commercial,2 - Research,4 - Lab,Vera Kessie Marsh,01-12-2009 00:00,01-06-2011
+Zorita Latifah Burns,ZLB1878,Zorita.Latifah.Burns@dtaa.com,SystemsEngineer,,1,2 - ResearchAndEngineering_Commercial,4 - Engineering,15 - SystemsEngineering,Salvador Hu Patel,01-12-2009 00:00,01-06-2011
+Harding Micah Adkins,HMA1258,Harding.Micah.Adkins@dtaa.com,WebDeveloper,Project 9,1,3 - ResearchAndEngineering_Government_Domestic,3 - SoftwareManagement,7 - WebSoftware,Farrah Molly Caldwell,01-12-2009 00:00,01-06-2011
+Sonya Unity Griffith,SUG0718,Sonya.Unity.Griffith@dtaa.com,Scientist,,1,4 - ResearchAndEngineering_Government_Foreign,2 - Research,1 - Lab,Jonathan Laith Casey,01-12-2009 00:00,01-06-2011
+Willa Daria Lopez,WDL0140,Willa.Daria.Lopez@dtaa.com,AdministrativeAssistant,,1,3 - ResearchAndEngineering_Government_Domestic,2 - Research,1 - Lab,Charlotte Ramona Maxwell,01-12-2009 00:00,01-06-2011
+Savannah Beatrice Terrell,SBT2585,Savannah.Beatrice.Terrell@dtaa.com,MechanicalEngineer,,1,3 - ResearchAndEngineering_Government_Domestic,4 - Engineering,17 - MechanicalEngineering,Ashton Jerome Meyers,01-12-2009 00:00,01-06-2011
+Gisela Kaden Buchanan,GKB1150,Gisela.Kaden.Buchanan@dtaa.com,ElectricalEngineer,,1,2 - ResearchAndEngineering_Commercial,4 - Engineering,8 - ElectricalEngineering,Colin Ignatius Hines,01-12-2009 00:00,01-12-2010
+Alyssa Penelope Mccarthy,APM0190,Alyssa.Penelope.Mccarthy@dtaa.com,AdministrativeAssistant,Project 42,1,3 - ResearchAndEngineering_Government_Domestic,4 - Engineering,4 - MaterialsEngineering,Benjamin Wylie Kane,01-12-2009 00:00,01-06-2011
+Judith Lynn Ryan,JLR3930,Judith.Lynn.Ryan@dtaa.com,ProductionLineWorker,,1,5 - Manufacturing_Commercial,3 - Assembly,14 - AssemblyDept,Keegan Noah Riggs,01-12-2009 00:00,01-06-2011
+Florence Amy Juarez,FAJ3608,Florence.Amy.Juarez@dtaa.com,ElectricalEngineer,,1,4 - ResearchAndEngineering_Government_Foreign,4 - Engineering,25 - SystemsEngineering,Todd Salvador Fisher,01-12-2009 00:00,01-02-2011
+Geraldine Mikayla Britt,GMB3703,Geraldine.Mikayla.Britt@dtaa.com,ProductionLineWorker,,1,6 - Manufacturing_Government,3 - Assembly,12 - AssemblyDept,Melissa Laura Cardenas,01-12-2009 00:00,01-06-2011
+Macon Malachi Rodriquez,MMR0700,Macon.Malachi.Rodriquez@dtaa.com,MechanicalEngineer,,1,3 - ResearchAndEngineering_Government_Domestic,4 - Engineering,6 - TestAndEvalualtion,Dana Christen Wilkins,01-12-2009 00:00,01-06-2011
+Ifeoma Audra Reynolds,IAR1895,Ifeoma.Audra.Reynolds@dtaa.com,ElectricalEngineer,,1,2 - ResearchAndEngineering_Commercial,4 - Engineering,16 - TestAndEvalualtion,Nicole Jennifer Rosario,01-12-2009 00:00,01-06-2011
+Oliver Ronan Jefferson,ORJ1401,Oliver.Ronan.Jefferson@dtaa.com,WebDeveloper,Project 56,1,4 - ResearchAndEngineering_Government_Foreign,3 - SoftwareManagement,7 - WebSoftware,Xena Ayanna Robbins,01-12-2009 00:00,01-06-2011
+Wallace Acton Larson,WAL0050,Wallace.Acton.Larson@dtaa.com,ITAdmin,,1,1 - Adminstration,5 - Security,2 - ElectronicSecurity,Carl Garrett Morgan,01-12-2009 00:00,01-06-2011
+Kylan Melinda Rose,KMR0373,Kylan.Melinda.Rose@dtaa.com,Mathematician,,1,8 - SalesAndMarketing_Commercial,1 - MarketAnalysis,,Malcolm Russell Sharpe,01-12-2009 00:00,01-06-2011
+Kermit Devin Rice,KDR3234,Kermit.Devin.Rice@dtaa.com,SystemsEngineer,,1,4 - ResearchAndEngineering_Government_Foreign,4 - Engineering,24 - SystemsEngineering,Oliver Brock Howe,01-12-2009 00:00,01-06-2011
+Dawn Summer Faulkner,DSF2557,Dawn.Summer.Faulkner@dtaa.com,Mathematician,,1,3 - ResearchAndEngineering_Government_Domestic,2 - Research,4 - Lab,Maxine Bianca Levine,01-12-2009 00:00,01-06-2011
+McKenzie Karen Waters,MKW0157,McKenzie.Karen.Waters@dtaa.com,SoftwareEngineer,Project 27,1,3 - ResearchAndEngineering_Government_Domestic,3 - SoftwareManagement,2 - DesktopSoftware,Hedy Ivana Pennington,01-12-2009 00:00,01-06-2011
+Shafira Amaya Berger,SAB3860,Shafira.Amaya.Berger@dtaa.com,SecurityGuard,,1,1 - Adminstration,5 - Security,12 - BuildingSecurity,Yvonne Kellie Walters,01-12-2009 00:00,01-06-2011
+Vincent Lamar Massey,VLM3572,Vincent.Lamar.Massey@dtaa.com,ElectricalEngineer,Project 88,1,3 - ResearchAndEngineering_Government_Domestic,4 - Engineering,25 - SystemsEngineering,Gage Yardley Hester,01-12-2009 00:00,01-06-2011
+Christopher James Craft,CJC2371,Christopher.James.Craft@dtaa.com,Technician,Project 7,1,9 - SalesAndMarketing_Government,3 - FieldService,3 - RegionalFieldService,Rhea Lydia Stein,01-12-2009 00:00,01-06-2011
+Fallon Kaden Hopper,FKH0804,Fallon.Kaden.Hopper@dtaa.com,MaterialsEngineer,,1,4 - ResearchAndEngineering_Government_Foreign,4 - Engineering,4 - MaterialsEngineering,Keiko Libby Porter,01-12-2009 00:00,01-06-2011
+Summer Evangeline Mejia,SEM1862,Summer.Evangeline.Mejia@dtaa.com,MaterialsEngineer,,1,2 - ResearchAndEngineering_Commercial,4 - Engineering,14 - MaterialsEngineering,Ralph Aladdin Bates,01-12-2009 00:00,01-06-2011
+Martha Gemma Grant,MGG0080,Martha.Gemma.Grant@dtaa.com,SoftwareEngineer,Project 43,1,2 - ResearchAndEngineering_Commercial,3 - SoftwareManagement,2 - DesktopSoftware,Yolanda Briar Joyner,01-12-2009 00:00,01-06-2011
+Amos Jackson Stephenson,AJS3899,Amos.Jackson.Stephenson@dtaa.com,Mathematician,,1,4 - ResearchAndEngineering_Government_Foreign,2 - Research,7 - Lab,Gareth Dante Mccray,01-12-2009 00:00,01-06-2011
+Richard Mason Nunez,RMN1355,Richard.Mason.Nunez@dtaa.com,Mathematician,,1,4 - ResearchAndEngineering_Government_Foreign,2 - Research,2 - Lab,Kim Mollie Warren,01-12-2009 00:00,01-06-2011
+Jemima Chelsea Weaver,JCW1332,Jemima.Chelsea.Weaver@dtaa.com,TestEngineer,Project 7,1,3 - ResearchAndEngineering_Government_Domestic,4 - Engineering,11 - TestAndEvalualtion,Hakeem Levi Mcgee,01-12-2009 00:00,01-06-2011
+Tamekah Phyllis Schmidt,TPS1568,Tamekah.Phyllis.Schmidt@dtaa.com,ProductionLineWorker,,1,6 - Manufacturing_Government,3 - Assembly,4 - AssemblyDept,Kennedy Beau Alvarez,01-12-2009 00:00,01-06-2011
+Emily Regina Guerrero,ERG3905,Emily.Regina.Guerrero@dtaa.com,Physicist,,1,4 - ResearchAndEngineering_Government_Foreign,2 - Research,7 - Lab,Gareth Dante Mccray,01-12-2009 00:00,01-06-2011
+Kamal Eric Deleon,KED1219,Kamal.Eric.Deleon@dtaa.com,SoftwareEngineer,Project 38,1,3 - ResearchAndEngineering_Government_Domestic,3 - SoftwareManagement,5 - DesktopSoftware,Kermit Ishmael Calderon,01-12-2009 00:00,01-04-2010
+Pamela Paloma Poole,PPP1295,Pamela.Paloma.Poole@dtaa.com,MaterialsEngineer,,1,3 - ResearchAndEngineering_Government_Domestic,4 - Engineering,9 - MaterialsEngineering,Castor Harper Faulkner,01-12-2009 00:00,01-06-2011
+Zeph Kasper Rowland,ZKR1397,Zeph.Kasper.Rowland@dtaa.com,WebDeveloper,,1,4 - ResearchAndEngineering_Government_Foreign,3 - SoftwareManagement,7 - WebSoftware,Xena Ayanna Robbins,01-12-2009 00:00,01-06-2011
+Palmer Marvin Gibbs,PMG0284,Palmer.Marvin.Gibbs@dtaa.com,Manager,Project 10,1,5 - Manufacturing_Commercial,2 - ManufacturingEngineering,,Bruce Marshall Blankenship,01-12-2009 00:00,01-06-2011
+Colby Elmo Tran,CET3786,Colby.Elmo.Tran@dtaa.com,Salesman,,1,9 - SalesAndMarketing_Government,2 - Sales,6 - RegionalSales,Martina Nina Cain,01-12-2009 00:00,01-06-2011
+Hadassah Melissa Cruz,HMC0592,Hadassah.Melissa.Cruz@dtaa.com,Mathematician,,1,3 - ResearchAndEngineering_Government_Domestic,2 - Research,1 - Lab,Charlotte Ramona Maxwell,01-12-2009 00:00,01-06-2011
+Garrison Barry Carrillo,GBC0907,Garrison.Barry.Carrillo@dtaa.com,Salesman,,1,8 - SalesAndMarketing_Commercial,2 - Sales,1 - RegionalSales,Florence Giselle Neal,01-12-2009 00:00,01-06-2011
+Vladimir Warren Vincent,VWV1249,Vladimir.Warren.Vincent@dtaa.com,WebDeveloper,,1,3 - ResearchAndEngineering_Government_Domestic,3 - SoftwareManagement,7 - WebSoftware,Farrah Molly Caldwell,01-12-2009 00:00,01-06-2011
+Felicia Sharon Parker,FSP0703,Felicia.Sharon.Parker@dtaa.com,MechanicalEngineer,,1,3 - ResearchAndEngineering_Government_Domestic,4 - Engineering,6 - TestAndEvalualtion,Dana Christen Wilkins,01-12-2009 00:00,01-06-2011
+Lani Leah Barnes,LLB3769,Lani.Leah.Barnes@dtaa.com,Technician,,1,8 - SalesAndMarketing_Commercial,3 - FieldService,6 - RegionalFieldService,Patience Montana Horton,01-12-2009 00:00,01-06-2011
+Deanna Diana Good,DDG1703,Deanna.Diana.Good@dtaa.com,Technician,,1,9 - SalesAndMarketing_Government,3 - FieldService,2 - RegionalFieldService,Haley Madeline Thomas,01-12-2009 00:00,01-06-2011
+Kenyon Lee Hardin,KLH0276,Kenyon.Lee.Hardin@dtaa.com,SystemsEngineer,,1,4 - ResearchAndEngineering_Government_Foreign,4 - Engineering,5 - SystemsEngineering,Jerry Reece Potts,01-12-2009 00:00,01-06-2011
+Willa Lara Rivas,WLR0707,Willa.Lara.Rivas@dtaa.com,Technician,,1,3 - ResearchAndEngineering_Government_Domestic,4 - Engineering,6 - TestAndEvalualtion,Dana Christen Wilkins,01-12-2009 00:00,01-01-2011
+Alden Ali Stark,AAS0144,Alden.Ali.Stark@dtaa.com,Scientist,,1,3 - ResearchAndEngineering_Government_Domestic,2 - Research,1 - Lab,Charlotte Ramona Maxwell,01-12-2009 00:00,01-06-2011
+Amity Hiroko Dudley,AHD2457,Amity.Hiroko.Dudley@dtaa.com,Mathematician,,1,2 - ResearchAndEngineering_Commercial,2 - Research,4 - Lab,Vera Kessie Marsh,01-12-2009 00:00,01-06-2011
+Nell Buffy Flynn,NBF3844,Nell.Buffy.Flynn@dtaa.com,NursePractitioner,,1,1 - Adminstration,4 - Safety,7 - Medical,Lev Myles Harrington,01-12-2009 00:00,01-06-2011
+Shannon Claire Cole,SCC1896,Shannon.Claire.Cole@dtaa.com,ElectricalEngineer,,1,2 - ResearchAndEngineering_Commercial,4 - Engineering,16 - TestAndEvalualtion,Nicole Jennifer Rosario,01-12-2009 00:00,01-06-2011
+Drake Ahmed Durham,DAD1785,Drake.Ahmed.Durham@dtaa.com,Mathematician,,1,2 - ResearchAndEngineering_Commercial,2 - Research,3 - Lab,Abel Cruz Wiley,01-12-2009 00:00,01-03-2010
+Brady James Stuart,BJS0744,Brady.James.Stuart@dtaa.com,SoftwareEngineer,Project 27,1,4 - ResearchAndEngineering_Government_Foreign,3 - SoftwareManagement,2 - DesktopSoftware,Andrew Tobias Hoover,01-12-2009 00:00,01-11-2010
+William Brent Hampton,WBH1861,William.Brent.Hampton@dtaa.com,MaterialsEngineer,,1,2 - ResearchAndEngineering_Commercial,4 - Engineering,14 - MaterialsEngineering,Ralph Aladdin Bates,01-12-2009 00:00,01-06-2011
+Kyra Imani Gallegos,KIG1594,Kyra.Imani.Gallegos@dtaa.com,Salesman,,1,8 - SalesAndMarketing_Commercial,2 - Sales,2 - RegionalSales,Troy Hayes Massey,01-12-2009 00:00,01-06-2011
+Ralph Forrest Jordan,RFJ2193,Ralph.Forrest.Jordan@dtaa.com,ProductionLineWorker,,1,5 - Manufacturing_Commercial,3 - Assembly,6 - AssemblyDept,Zelda Idona Ross,01-12-2009 00:00,01-06-2011
+Elizabeth Maxine Owens,EMO0159,Elizabeth.Maxine.Owens@dtaa.com,SoftwareEngineer,Project 48,1,3 - ResearchAndEngineering_Government_Domestic,3 - SoftwareManagement,2 - DesktopSoftware,Hedy Ivana Pennington,01-12-2009 00:00,01-06-2011
+Alexis Shaeleigh Mcleod,ASM3925,Alexis.Shaeleigh.Mcleod@dtaa.com,StockroomClerk,,1,5 - Manufacturing_Commercial,3 - Assembly,13 - Stockroom,Winter Adele Hahn,01-12-2009 00:00,01-06-2011
+Fatima Karleigh Murray,FKM1622,Fatima.Karleigh.Murray@dtaa.com,Technician,,1,8 - SalesAndMarketing_Commercial,3 - FieldService,2 - RegionalFieldService,Byron Elmo Buchanan,01-12-2009 00:00,01-06-2011
+Aristotle Len Torres,ALT1354,Aristotle.Len.Torres@dtaa.com,Scientist,,1,4 - ResearchAndEngineering_Government_Foreign,2 - Research,2 - Lab,Kim Mollie Warren,01-12-2009 00:00,01-06-2011
+Audrey Vanna Pugh,AVP3044,Audrey.Vanna.Pugh@dtaa.com,ITAdmin,,1,1 - Adminstration,5 - Security,10 - ElectronicSecurity,Lois Rhonda Snow,01-12-2009 00:00,01-06-2011
+Bevis Devin Vance,BDV2474,Bevis.Devin.Vance@dtaa.com,MechanicalEngineer,,1,2 - ResearchAndEngineering_Commercial,4 - Engineering,17 - MechanicalEngineering,Imogene Charde Hicks,01-12-2009 00:00,01-06-2011
+Anika Rylee Barnett,ARB3934,Anika.Rylee.Barnett@dtaa.com,ProductionLineWorker,,1,5 - Manufacturing_Commercial,3 - Assembly,14 - AssemblyDept,Keegan Noah Riggs,01-12-2009 00:00,01-06-2011
+Gillian Cameron Larsen,GCL1782,Gillian.Cameron.Larsen@dtaa.com,Physicist,,1,2 - ResearchAndEngineering_Commercial,2 - Research,3 - Lab,Abel Cruz Wiley,01-12-2009 00:00,01-06-2011
+Brennan Nicolas Sykes,BNS3594,Brennan.Nicolas.Sykes@dtaa.com,ComputerScientist,,1,4 - ResearchAndEngineering_Government_Foreign,4 - Engineering,25 - SystemsEngineering,Todd Salvador Fisher,01-12-2009 00:00,01-06-2011
+Zoe Nerea Brennan,ZNB3313,Zoe.Nerea.Brennan@dtaa.com,StockroomClerk,,1,6 - Manufacturing_Government,3 - Assembly,9 - Stockroom,September Hanae Ward,01-12-2009 00:00,01-06-2011
+Ahmed Hayes Burton,AHB0648,Ahmed.Hayes.Burton@dtaa.com,TechnicalWriter,Project 32,1,3 - ResearchAndEngineering_Government_Domestic,4 - Engineering,1 - Publications,Carly Kaden Berry,01-12-2009 00:00,01-06-2011
+Alfonso Griffith Forbes,AGF1810,Alfonso.Griffith.Forbes@dtaa.com,ComputerProgrammer,,1,2 - ResearchAndEngineering_Commercial,3 - SoftwareManagement,9 - WebSoftware,Blair Hope Estes,01-12-2009 00:00,01-03-2011
+Kiona Florence Bullock,KFB2257,Kiona.Florence.Bullock@dtaa.com,Salesman,,1,8 - SalesAndMarketing_Commercial,2 - Sales,3 - RegionalSales,Gillian Nelle Holland,01-12-2009 00:00,01-03-2010
+Echo Haley Bauer,EHB0942,Echo.Haley.Bauer@dtaa.com,Technician,,1,8 - SalesAndMarketing_Commercial,3 - FieldService,1 - RegionalFieldService,Jessamine Madeson Eaton,01-12-2009 00:00,01-06-2011
+Lionel Cameron Sullivan,LCS3042,Lionel.Cameron.Sullivan@dtaa.com,ITAdmin,,1,1 - Adminstration,5 - Security,10 - ElectronicSecurity,Lois Rhonda Snow,01-12-2009 00:00,01-06-2011
+Amir Caldwell Russo,ACR0748,Amir.Caldwell.Russo@dtaa.com,HardwareEngineer,,1,4 - ResearchAndEngineering_Government_Foreign,3 - SoftwareManagement,3 - EmbeddedSoftware,Grant Lamar Fulton,01-12-2009 00:00,01-06-2011
+Clinton Lane English,CLE3098,Clinton.Lane.English@dtaa.com,ElectricalEngineer,,1,2 - ResearchAndEngineering_Commercial,4 - Engineering,23 - ElectricalEngineering,Diana Colette Clayton,01-12-2009 00:00,01-06-2011
+Kiara Olympia Maxwell,KOM1306,Kiara.Olympia.Maxwell@dtaa.com,SystemsEngineer,,1,3 - ResearchAndEngineering_Government_Domestic,4 - Engineering,10 - SystemsEngineering,Zachery Hayes Fuller,01-12-2009 00:00,01-06-2011
+Amos James Garrison,AJG0240,Amos.James.Garrison@dtaa.com,ElectricalEngineer,,1,4 - ResearchAndEngineering_Government_Foreign,3 - SoftwareManagement,3 - EmbeddedSoftware,Grant Lamar Fulton,01-12-2009 00:00,01-12-2010
+Gemma Scarlet Christian,GSC0192,Gemma.Scarlet.Christian@dtaa.com,MaterialsEngineer,,1,3 - ResearchAndEngineering_Government_Domestic,4 - Engineering,4 - MaterialsEngineering,Benjamin Wylie Kane,01-12-2009 00:00,01-06-2011
+Jasmine Tamara Sanford,JTS2090,Jasmine.Tamara.Sanford@dtaa.com,ElectricalEngineer,,1,4 - ResearchAndEngineering_Government_Foreign,4 - Engineering,13 - ElectricalEngineering,Barrett Ulysses Shepherd,01-12-2009 00:00,01-06-2011
+Elizabeth Karen Berger,EKB3828,Elizabeth.Karen.Berger@dtaa.com,Technician,,1,9 - SalesAndMarketing_Government,3 - FieldService,6 - RegionalFieldService,Uriah Sean Collins,01-12-2009 00:00,01-06-2011
+Coby Isaiah Young,CIY1654,Coby.Isaiah.Young@dtaa.com,Salesman,,1,9 - SalesAndMarketing_Government,2 - Sales,2 - RegionalSales,Cheryl Brianna Aguirre,01-12-2009 00:00,01-06-2011
+Ali Emmanuel Burns,AEB3574,Ali.Emmanuel.Burns@dtaa.com,SystemsEngineer,,1,3 - ResearchAndEngineering_Government_Domestic,4 - Engineering,25 - SystemsEngineering,Gage Yardley Hester,01-12-2009 00:00,01-06-2011
+Odette Denise Sloan,ODS0893,Odette.Denise.Sloan@dtaa.com,ProductionLineWorker,,1,6 - Manufacturing_Government,3 - Assembly,2 - AssemblyDept,Mona Jolene Frye,01-12-2009 00:00,01-06-2011
+Belle Haviva Donovan,BHD0598,Belle.Haviva.Donovan@dtaa.com,Mathematician,,1,3 - ResearchAndEngineering_Government_Domestic,2 - Research,1 - Lab,Charlotte Ramona Maxwell,01-12-2009 00:00,01-06-2011
+Sacha Ivy Mccormick,SIM3373,Sacha.Ivy.Mccormick@dtaa.com,Salesman,,1,8 - SalesAndMarketing_Commercial,2 - Sales,5 - RegionalSales,Otto Alexander Wilkins,01-12-2009 00:00,01-06-2011
+Karleigh Wilma Davenport,KWD3977,Karleigh.Wilma.Davenport@dtaa.com,StockroomClerk,,1,6 - Manufacturing_Government,3 - Assembly,13 - Stockroom,Colby Kibo Guzman,01-12-2009 00:00,01-06-2011
+Ross Oleg Roman,ROR3967,Ross.Oleg.Roman@dtaa.com,StockroomClerk,,1,6 - Manufacturing_Government,3 - Assembly,13 - Stockroom,Colby Kibo Guzman,01-12-2009 00:00,01-06-2011
+Cody Thomas Hansen,CTH3020,Cody.Thomas.Hansen@dtaa.com,NursePractitioner,,1,1 - Adminstration,4 - Safety,5 - Medical,Dustin Walter Cole,01-12-2009 00:00,01-06-2011
+Candace Imani Delaney,CID3640,Candace.Imani.Delaney@dtaa.com,ProductionLineWorker,,1,5 - Manufacturing_Commercial,3 - Assembly,12 - AssemblyDept,Brynne Camille Whitfield,01-12-2009 00:00,01-06-2011
+Aileen Yen Acevedo,AYA3962,Aileen.Yen.Acevedo@dtaa.com,StockroomClerk,,1,6 - Manufacturing_Government,3 - Assembly,13 - Stockroom,Colby Kibo Guzman,01-12-2009 00:00,01-06-2011
+Guy Nicolas Bray,GNB3337,Guy.Nicolas.Bray@dtaa.com,ProductionLineWorker,,1,6 - Manufacturing_Government,3 - Assembly,10 - AssemblyDept,Ira Austin Avery,01-12-2009 00:00,01-03-2010
+Boris Hall Gomez,BHG3238,Boris.Hall.Gomez@dtaa.com,SystemsEngineer,,1,4 - ResearchAndEngineering_Government_Foreign,4 - Engineering,24 - SystemsEngineering,Oliver Brock Howe,01-12-2009 00:00,01-06-2011
+Georgia Phyllis Daniel,GPD3917,Georgia.Phyllis.Daniel@dtaa.com,StockroomClerk,,1,5 - Manufacturing_Commercial,3 - Assembly,13 - Stockroom,Winter Adele Hahn,01-12-2009 00:00,01-06-2011
+Deborah Madaline Horton,DMH0011,Deborah.Madaline.Horton@dtaa.com,VicePresident,,1,9 - SalesAndMarketing_Government,,,Lydia Serena Lucas,01-12-2009 00:00,01-06-2011
+Gretchen Courtney Morgan,GCM1580,Gretchen.Courtney.Morgan@dtaa.com,ProductionLineWorker,,1,6 - Manufacturing_Government,3 - Assembly,4 - AssemblyDept,Kennedy Beau Alvarez,01-12-2009 00:00,01-02-2010
+Lawrence Jared Ellison,LJE2413,Lawrence.Jared.Ellison@dtaa.com,SecurityGuard,,1,1 - Adminstration,5 - Security,7 - BuildingSecurity,Armand Myles Jimenez,01-12-2009 00:00,01-06-2011
+Basil Lamar Salazar,BLS3327,Basil.Lamar.Salazar@dtaa.com,ProductionLineWorker,,1,6 - Manufacturing_Government,3 - Assembly,10 - AssemblyDept,Ira Austin Avery,01-12-2009 00:00,01-06-2011
+Azalia Ori Camacho,AOC0982,Azalia.Ori.Camacho@dtaa.com,Technician,,1,9 - SalesAndMarketing_Government,3 - FieldService,1 - RegionalFieldService,Sydney Medge Ellis,01-12-2009 00:00,01-06-2011
+Thomas Hiram Waters,THW1425,Thomas.Hiram.Waters@dtaa.com,ElectricalEngineer,,1,4 - ResearchAndEngineering_Government_Foreign,4 - Engineering,8 - ElectricalEngineering,Sarah Cleo Hubbard,01-12-2009 00:00,01-06-2011
+Wyatt Rajah Francis,WRF3534,Wyatt.Rajah.Francis@dtaa.com,ElectricalEngineer,,1,2 - ResearchAndEngineering_Commercial,4 - Engineering,25 - SystemsEngineering,Quail Wilma Long,01-12-2009 00:00,01-06-2011
+Ruby Amy Benton,RAB0455,Ruby.Amy.Benton@dtaa.com,SecurityGuard,,1,1 - Adminstration,5 - Security,1 - BuildingSecurity,Malachi Herrod Henson,01-12-2009 00:00,01-06-2011
+Aubrey Dominic Stewart,ADS2950,Aubrey.Dominic.Stewart@dtaa.com,Salesman,,1,9 - SalesAndMarketing_Government,2 - Sales,4 - RegionalSales,Tanisha Chiquita Mullins,01-12-2009 00:00,01-12-2010
+Ursula Katelyn Slater,UKS1465,Ursula.Katelyn.Slater@dtaa.com,MechanicalEngineer,,1,4 - ResearchAndEngineering_Government_Foreign,4 - Engineering,11 - TestAndEvalualtion,Naida Shellie Barlow,01-12-2009 00:00,01-06-2011
+Orson Caldwell Hodges,OCH2853,Orson.Caldwell.Hodges@dtaa.com,ProductionLineWorker,,1,6 - Manufacturing_Government,3 - Assembly,8 - AssemblyDept,Demetria Sage Melendez,01-12-2009 00:00,01-06-2011
+Denton Cadman Greene,DCG2203,Denton.Cadman.Greene@dtaa.com,StockroomClerk,,1,6 - Manufacturing_Government,3 - Assembly,5 - Stockroom,Malachi Nicolas Ward,01-12-2009 00:00,01-06-2011
+Anjolie Brynne Jennings,ABJ0281,Anjolie.Brynne.Jennings@dtaa.com,TestEngineer,Project 62,1,4 - ResearchAndEngineering_Government_Foreign,4 - Engineering,6 - TestAndEvalualtion,Oprah Gail Webb,01-12-2009 00:00,01-05-2010
+Aladdin Taylor Fry,ATF3951,Aladdin.Taylor.Fry@dtaa.com,ProductionLineWorker,,1,5 - Manufacturing_Commercial,3 - Assembly,14 - AssemblyDept,Keegan Noah Riggs,01-12-2009 00:00,01-06-2011
+Dylan Blaze Logan,DBL2605,Dylan.Blaze.Logan@dtaa.com,ElectricalEngineer,Project 95,1,3 - ResearchAndEngineering_Government_Domestic,4 - Engineering,18 - ElectricalEngineering,Malcolm Amal Rollins,01-12-2009 00:00,01-06-2011
+Myles Arsenio Kelley,MAK1309,Myles.Arsenio.Kelley@dtaa.com,HardwareEngineer,,1,3 - ResearchAndEngineering_Government_Domestic,4 - Engineering,10 - SystemsEngineering,Zachery Hayes Fuller,01-12-2009 00:00,01-06-2011
+Elizabeth Illana York,EIY2749,Elizabeth.Illana.York@dtaa.com,HardwareEngineer,,1,4 - ResearchAndEngineering_Government_Foreign,4 - Engineering,20 - SystemsEngineering,Aline Linda Bowen,01-12-2009 00:00,01-06-2011
+Tatyana Brianna Conley,TBC2256,Tatyana.Brianna.Conley@dtaa.com,Salesman,,1,8 - SalesAndMarketing_Commercial,2 - Sales,3 - RegionalSales,Gillian Nelle Holland,01-12-2009 00:00,01-06-2011
+Thomas Malik Bullock,TMB1474,Thomas.Malik.Bullock@dtaa.com,TestEngineer,Project 34,1,4 - ResearchAndEngineering_Government_Foreign,4 - Engineering,11 - TestAndEvalualtion,Naida Shellie Barlow,01-12-2009 00:00,01-06-2011
+Rina Octavia Sloan,ROS2030,Rina.Octavia.Sloan@dtaa.com,Scientist,,1,4 - ResearchAndEngineering_Government_Foreign,2 - Research,3 - Lab,Lamar Benjamin Johnston,01-12-2009 00:00,01-06-2011
+Steven William Hodges,SWH1053,Steven.William.Hodges@dtaa.com,ITAdmin,Project 11,1,1 - Adminstration,5 - Security,4 - ElectronicSecurity,Timon Duncan Harrison,01-12-2009 00:00,01-06-2011
+Evangeline Maggy Knight,EMK3809,Evangeline.Maggy.Knight@dtaa.com,Technician,,1,9 - SalesAndMarketing_Government,3 - FieldService,6 - RegionalFieldService,Uriah Sean Collins,01-12-2009 00:00,01-06-2011
+Isabella Clio Palmer,ICP3710,Isabella.Clio.Palmer@dtaa.com,ProductionLineWorker,,1,6 - Manufacturing_Government,3 - Assembly,12 - AssemblyDept,Melissa Laura Cardenas,01-12-2009 00:00,01-06-2011
+Madonna Belle Salinas,MBS1375,Madonna.Belle.Salinas@dtaa.com,SoftwareDeveloper,Project 20,1,4 - ResearchAndEngineering_Government_Foreign,3 - SoftwareManagement,6 - EmbeddedSoftware,Leah Kerry Stephenson,01-12-2009 00:00,01-06-2011
+Kai Rosalyn Nielsen,KRN2211,Kai.Rosalyn.Nielsen@dtaa.com,StockroomClerk,,1,6 - Manufacturing_Government,3 - Assembly,5 - Stockroom,Malachi Nicolas Ward,01-12-2009 00:00,01-06-2011
+Jasper Vernon Zamora,JVZ3437,Jasper.Vernon.Zamora@dtaa.com,Salesman,,1,9 - SalesAndMarketing_Government,2 - Sales,5 - RegionalSales,Charles Ulric Lynn,01-12-2009 00:00,01-06-2011
+Cameron Julian Hobbs,CJH0382,Cameron.Julian.Hobbs@dtaa.com,Salesman,,1,8 - SalesAndMarketing_Commercial,2 - Sales,1 - RegionalSales,Florence Giselle Neal,01-12-2009 00:00,01-06-2011
+Nichole Hedwig Kerr,NHK2846,Nichole.Hedwig.Kerr@dtaa.com,ProductionLineWorker,,1,6 - Manufacturing_Government,3 - Assembly,8 - AssemblyDept,Demetria Sage Melendez,01-12-2009 00:00,01-06-2011
+Reed Louis Kline,RLK3490,Reed.Louis.Kline@dtaa.com,NursePractitioner,,1,1 - Adminstration,4 - Safety,6 - Medical,Cathleen Illana Stanton,01-12-2009 00:00,01-06-2011
+Naida Shellie Barlow,NSB1016,Naida.Shellie.Barlow@dtaa.com,ChiefEngineer,,1,4 - ResearchAndEngineering_Government_Foreign,4 - Engineering,11 - TestAndEvalualtion,Jason Amery Franco,01-12-2009 00:00,01-06-2011
+John Rahim Reynolds,JRR3014,John.Rahim.Reynolds@dtaa.com,FieldServiceEngineer,,1,8 - SalesAndMarketing_Commercial,3 - FieldService,5 - RegionalFieldService,Shaine Dorothy Woodard,01-12-2009 00:00,01-06-2011
+Aline Basia Webb,ABW0501,Aline.Basia.Webb@dtaa.com,ElectricalEngineer,,1,2 - ResearchAndEngineering_Commercial,3 - SoftwareManagement,3 - EmbeddedSoftware,Anjolie Samantha Gonzales,01-12-2009 00:00,01-06-2011
+Stone Camden Brown,SCB1280,Stone.Camden.Brown@dtaa.com,ElectricalEngineer,,1,3 - ResearchAndEngineering_Government_Domestic,4 - Engineering,8 - ElectricalEngineering,Megan Kalia Dawson,01-12-2009 00:00,01-06-2011
+Mary Dawn Hodges,MDH2713,Mary.Dawn.Hodges@dtaa.com,ElectricalEngineer,,1,4 - ResearchAndEngineering_Government_Foreign,4 - Engineering,18 - ElectricalEngineering,Hammett Hamish Donaldson,01-12-2009 00:00,01-06-2011
+Theodore Tobias Dominguez,TTD2873,Theodore.Tobias.Dominguez@dtaa.com,ProductionLineWorker,,1,6 - Manufacturing_Government,3 - Assembly,8 - AssemblyDept,Demetria Sage Melendez,01-12-2009 00:00,01-06-2011
+Whilemina Venus Carroll,WVC3623,Whilemina.Venus.Carroll@dtaa.com,StockroomClerk,,1,5 - Manufacturing_Commercial,3 - Assembly,11 - Stockroom,Rafael Jeremy Sellers,01-12-2009 00:00,01-06-2011
+Sopoline Mollie Greer,SMG1268,Sopoline.Mollie.Greer@dtaa.com,MechanicalEngineer,,1,3 - ResearchAndEngineering_Government_Domestic,4 - Engineering,7 - MechanicalEngineering,Akeem Timothy Manning,01-12-2009 00:00,01-01-2011
+Violet Sopoline Jordan,VSJ2569,Violet.Sopoline.Jordan@dtaa.com,WebDeveloper,,1,3 - ResearchAndEngineering_Government_Domestic,3 - SoftwareManagement,10 - WebSoftware,Brenna Nora Sears,01-12-2009 00:00,01-09-2010
+Judith Naida Gallegos,JNG1998,Judith.Naida.Gallegos@dtaa.com,ComputerScientist,,1,3 - ResearchAndEngineering_Government_Domestic,4 - Engineering,15 - SystemsEngineering,Reese Hoyt Beck,01-12-2009 00:00,01-06-2011
+Taylor Zachary Maddox,TZM0716,Taylor.Zachary.Maddox@dtaa.com,Physicist,,1,4 - ResearchAndEngineering_Government_Foreign,2 - Research,1 - Lab,Jonathan Laith Casey,01-12-2009 00:00,01-06-2011
+Rhoda Kai Walls,RKW1754,Rhoda.Kai.Walls@dtaa.com,SecurityGuard,,1,1 - Adminstration,5 - Security,5 - BuildingSecurity,Rose Wilma Nieves,01-12-2009 00:00,01-06-2011
+Mia Georgia Berger,MGB0326,Mia.Georgia.Berger@dtaa.com,AdministrativeAssistant,,1,6 - Manufacturing_Government,2 - ManufacturingEngineering,,Jane Sarah Barron,01-12-2009 00:00,01-06-2011
+Sophia Scarlet Dunlap,SSD3197,Sophia.Scarlet.Dunlap@dtaa.com,Physicist,,1,4 - ResearchAndEngineering_Government_Foreign,2 - Research,5 - Lab,Geoffrey Rahim Griffin,01-12-2009 00:00,01-06-2011
+Theodore Victor Campos,TVC2918,Theodore.Victor.Campos@dtaa.com,Technician,,1,8 - SalesAndMarketing_Commercial,3 - FieldService,4 - RegionalFieldService,Nolan Jerome Wagner,01-12-2009 00:00,01-06-2011
+Rooney Micah Lara,RML2789,Rooney.Micah.Lara@dtaa.com,StockroomClerk,,1,5 - Manufacturing_Commercial,3 - Assembly,7 - Stockroom,Stephen Tanek Kirkland,01-12-2009 00:00,01-06-2011
+Edward Harding Vaughan,EHV1237,Edward.Harding.Vaughan@dtaa.com,SoftwareDeveloper,Project 13,1,3 - ResearchAndEngineering_Government_Domestic,3 - SoftwareManagement,6 - EmbeddedSoftware,Scarlet Genevieve Contreras,01-12-2009 00:00,01-06-2011
+Lara Halla Hubbard,LHH2148,Lara.Halla.Hubbard@dtaa.com,TestEngineer,Project 45,1,4 - ResearchAndEngineering_Government_Foreign,4 - Engineering,16 - TestAndEvalualtion,Ifeoma Mechelle Nash,01-12-2009 00:00,01-06-2011
+Pearl Jennifer Frederick,PJF2579,Pearl.Jennifer.Frederick@dtaa.com,ComputerProgrammer,,1,3 - ResearchAndEngineering_Government_Domestic,3 - SoftwareManagement,10 - WebSoftware,Brenna Nora Sears,01-12-2009 00:00,01-06-2011
+Todd Dolan Mcfarland,TDM2658,Todd.Dolan.Mcfarland@dtaa.com,MechanicalEngineer,,1,3 - ResearchAndEngineering_Government_Domestic,4 - Engineering,21 - TestAndEvalualtion,Dillon Josiah Roy,01-12-2009 00:00,01-06-2011
+Merritt Coby Quinn,MCQ1546,Merritt.Coby.Quinn@dtaa.com,StockroomClerk,,1,6 - Manufacturing_Government,3 - Assembly,3 - Stockroom,Brianna Ann Webster,01-12-2009 00:00,01-06-2011
+Nevada Hadassah Yang,NHY0685,Nevada.Hadassah.Yang@dtaa.com,HardwareEngineer,,1,3 - ResearchAndEngineering_Government_Domestic,4 - Engineering,5 - SystemsEngineering,Nigel Jakeem Mosley,01-12-2009 00:00,01-06-2011
+Kyla Jenna Blake,KJB3654,Kyla.Jenna.Blake@dtaa.com,ProductionLineWorker,,1,5 - Manufacturing_Commercial,3 - Assembly,12 - AssemblyDept,Brynne Camille Whitfield,01-12-2009 00:00,01-06-2011
+Amber Maxine Ellis,AME1490,Amber.Maxine.Ellis@dtaa.com,StockroomClerk,,1,5 - Manufacturing_Commercial,3 - Assembly,3 - Stockroom,Cooper Ali Stuart,01-12-2009 00:00,01-02-2011
+Benjamin Harper Byrd,BHB2598,Benjamin.Harper.Byrd@dtaa.com,MechanicalEngineer,,1,3 - ResearchAndEngineering_Government_Domestic,4 - Engineering,17 - MechanicalEngineering,Ashton Jerome Meyers,01-12-2009 00:00,01-07-2010
+Allegra April Bates,AAB0398,Allegra.April.Bates@dtaa.com,AdministrativeAssistant,,1,9 - SalesAndMarketing_Government,,,Deborah Madaline Horton,01-12-2009 00:00,01-06-2011
+Xaviera Astra Leblanc,XAL2816,Xaviera.Astra.Leblanc@dtaa.com,ProductionLineWorker,,1,5 - Manufacturing_Commercial,3 - Assembly,8 - AssemblyDept,Kuame Alvin Henry,01-12-2009 00:00,01-06-2011
+Kaye Natalie Kidd,KNK1428,Kaye.Natalie.Kidd@dtaa.com,ElectricalEngineer,,1,4 - ResearchAndEngineering_Government_Foreign,4 - Engineering,8 - ElectricalEngineering,Sarah Cleo Hubbard,01-12-2009 00:00,01-06-2011
+Igor Gil Page,IGP1784,Igor.Gil.Page@dtaa.com,Mathematician,,1,2 - ResearchAndEngineering_Commercial,2 - Research,3 - Lab,Abel Cruz Wiley,01-12-2009 00:00,01-06-2011
+Florence Tatiana Frost,FTF1665,Florence.Tatiana.Frost@dtaa.com,Salesman,,1,9 - SalesAndMarketing_Government,2 - Sales,2 - RegionalSales,Cheryl Brianna Aguirre,01-12-2009 00:00,01-06-2011
+Whilemina Selma Bradford,WSB1368,Whilemina.Selma.Bradford@dtaa.com,SoftwareEngineer,Project 0,1,4 - ResearchAndEngineering_Government_Foreign,3 - SoftwareManagement,5 - DesktopSoftware,Zephania Chaim Terry,01-12-2009 00:00,01-06-2011
+Rama Emma Mccray,REM0580,Rama.Emma.Mccray@dtaa.com,MechanicalEngineer,,1,2 - ResearchAndEngineering_Commercial,4 - Engineering,6 - TestAndEvalualtion,Donna Renee Dejesus,01-12-2009 00:00,01-02-2011
+Fuller Taylor Spears,FTS0246,Fuller.Taylor.Spears@dtaa.com,Manager,Project 95,1,4 - ResearchAndEngineering_Government_Foreign,4 - Engineering,1 - Publications,Jason Amery Franco,01-12-2009 00:00,01-06-2011
+Wyatt Honorato Lawson,WHL3282,Wyatt.Honorato.Lawson@dtaa.com,ProductionLineWorker,,1,5 - Manufacturing_Commercial,3 - Assembly,10 - AssemblyDept,Austin Joel Coleman,01-12-2009 00:00,01-06-2011
+Edward Amal Munoz,EAM1432,Edward.Amal.Munoz@dtaa.com,ElectricalEngineer,,1,4 - ResearchAndEngineering_Government_Foreign,4 - Engineering,8 - ElectricalEngineering,Sarah Cleo Hubbard,01-12-2009 00:00,01-06-2011
+Teagan Adena Baker,TAB3539,Teagan.Adena.Baker@dtaa.com,ElectricalEngineer,,1,2 - ResearchAndEngineering_Commercial,4 - Engineering,25 - SystemsEngineering,Quail Wilma Long,01-12-2009 00:00,01-06-2011
+Blair Aquila Lowe,BAL3618,Blair.Aquila.Lowe@dtaa.com,StockroomClerk,,1,5 - Manufacturing_Commercial,3 - Assembly,11 - Stockroom,Rafael Jeremy Sellers,01-12-2009 00:00,01-06-2011
+Galvin Mark Irwin,GMI1134,Galvin.Mark.Irwin@dtaa.com,MechanicalEngineer,,1,2 - ResearchAndEngineering_Commercial,4 - Engineering,7 - MechanicalEngineering,Leo Alvin Chase,01-12-2009 00:00,01-06-2011
+Dawn Flavia Melton,DFM2933,Dawn.Flavia.Melton@dtaa.com,Technician,,1,8 - SalesAndMarketing_Commercial,3 - FieldService,4 - RegionalFieldService,Nolan Jerome Wagner,01-12-2009 00:00,01-06-2011
+Sean Zephania Golden,SZG0325,Sean.Zephania.Golden@dtaa.com,IndustrialEngineer,Project 27,1,6 - Manufacturing_Government,1 - IndustrialEngineering,,Tallulah Natalie Ramirez,01-12-2009 00:00,01-06-2011
+Ronan Ferdinand Simmons,RFS1633,Ronan.Ferdinand.Simmons@dtaa.com,Technician,,1,8 - SalesAndMarketing_Commercial,3 - FieldService,2 - RegionalFieldService,Byron Elmo Buchanan,01-12-2009 00:00,01-06-2011
+Cooper Wallace Hodge,CWH3487,Cooper.Wallace.Hodge@dtaa.com,NursePractitioner,,1,1 - Adminstration,4 - Safety,6 - Medical,Cathleen Illana Stanton,01-12-2009 00:00,01-06-2011
+Graiden Rogan Moore,GRM1511,Graiden.Rogan.Moore@dtaa.com,ProductionLineWorker,,1,5 - Manufacturing_Commercial,3 - Assembly,4 - AssemblyDept,Mark William Horne,01-12-2009 00:00,01-11-2010
+Leo Reece Graves,LRG3408,Leo.Reece.Graves@dtaa.com,Technician,,1,8 - SalesAndMarketing_Commercial,3 - FieldService,5 - RegionalFieldService,John Rahim Reynolds,01-12-2009 00:00,01-06-2011
+Odessa Quincy Leach,OQL3890,Odessa.Quincy.Leach@dtaa.com,Scientist,,1,3 - ResearchAndEngineering_Government_Domestic,2 - Research,7 - Lab,Patrick Samuel Hutchinson,01-12-2009 00:00,01-06-2011
+Noelani Hedy Moses,NHM1805,Noelani.Hedy.Moses@dtaa.com,ComputerProgrammer,,1,2 - ResearchAndEngineering_Commercial,3 - SoftwareManagement,8 - DesktopSoftware,Lucius Orlando Patton,01-12-2009 00:00,01-06-2011
+Scarlet Genevieve Contreras,SGC1001,Scarlet.Genevieve.Contreras@dtaa.com,Manager,Project 32,1,3 - ResearchAndEngineering_Government_Domestic,3 - SoftwareManagement,6 - EmbeddedSoftware,Kaden Ezekiel Osborne,01-12-2009 00:00,01-06-2011
+Devin Derek Gentry,DDG1822,Devin.Derek.Gentry@dtaa.com,WebDeveloper,,1,2 - ResearchAndEngineering_Commercial,3 - SoftwareManagement,9 - WebSoftware,Blair Hope Estes,01-12-2009 00:00,01-06-2011
+Naida Stacey Webb,NSW0122,Naida.Stacey.Webb@dtaa.com,SystemsEngineer,,1,2 - ResearchAndEngineering_Commercial,4 - Engineering,5 - SystemsEngineering,Dora Aretha Macdonald,01-12-2009 00:00,01-06-2011
+Barbara Kiayada Shaw,BKS2069,Barbara.Kiayada.Shaw@dtaa.com,SoftwareDeveloper,Project 64,1,4 - ResearchAndEngineering_Government_Foreign,3 - SoftwareManagement,9 - WebSoftware,Amery Rahim Chaney,01-12-2009 00:00,01-06-2011
+Dean Lars Mejia,DLM2826,Dean.Lars.Mejia@dtaa.com,StockroomClerk,,1,6 - Manufacturing_Government,3 - Assembly,7 - Stockroom,Britanney Ursa Shepard,01-12-2009 00:00,01-06-2011
+Herrod Allen Riggs,HAR1101,Herrod.Allen.Riggs@dtaa.com,ElectricalEngineer,,1,2 - ResearchAndEngineering_Commercial,3 - SoftwareManagement,6 - EmbeddedSoftware,Carl Alfonso Roman,01-12-2009 00:00,01-06-2011
+Mary Camilla Stephens,MCS1078,Mary.Camilla.Stephens@dtaa.com,Scientist,,1,2 - ResearchAndEngineering_Commercial,2 - Research,2 - Lab,Victoria Winter Barker,01-12-2009 00:00,01-06-2011
+Elvis Ulric Vargas,EUV1842,Elvis.Ulric.Vargas@dtaa.com,ElectricalEngineer,,1,2 - ResearchAndEngineering_Commercial,4 - Engineering,13 - ElectricalEngineering,Cole Nicolas Knight,01-12-2009 00:00,01-06-2011
+Wendy Kaye Stanley,WKS3265,Wendy.Kaye.Stanley@dtaa.com,StockroomClerk,,1,5 - Manufacturing_Commercial,3 - Assembly,9 - Stockroom,Quincy Guy Shannon,01-12-2009 00:00,01-06-2011
+William Kieran Travis,WKT0099,William.Kieran.Travis@dtaa.com,TechnicalWriter,Project 43,1,2 - ResearchAndEngineering_Commercial,4 - Engineering,1 - Publications,Sonia Francesca Leblanc,01-12-2009 00:00,01-06-2011
+Allegra Shoshana Sosa,ASS0120,Allegra.Shoshana.Sosa@dtaa.com,SystemsEngineer,,1,2 - ResearchAndEngineering_Commercial,4 - Engineering,5 - SystemsEngineering,Dora Aretha Macdonald,01-12-2009 00:00,01-06-2011
+Caleb Hiram Lindsey,CHL2644,Caleb.Hiram.Lindsey@dtaa.com,ElectricalEngineer,,1,3 - ResearchAndEngineering_Government_Domestic,4 - Engineering,21 - TestAndEvalualtion,Dillon Josiah Roy,01-12-2009 00:00,01-06-2011
+Buffy Laurel Holloway,BLH3602,Buffy.Laurel.Holloway@dtaa.com,ComputerScientist,,1,4 - ResearchAndEngineering_Government_Foreign,4 - Engineering,25 - SystemsEngineering,Todd Salvador Fisher,01-12-2009 00:00,01-06-2011
+Brooke Yoko Carr,BYC3970,Brooke.Yoko.Carr@dtaa.com,StockroomClerk,Project 25,1,6 - Manufacturing_Government,3 - Assembly,13 - Stockroom,Colby Kibo Guzman,01-12-2009 00:00,01-06-2011
+Jonah Hammett Hickman,JHH3462,Jonah.Hammett.Hickman@dtaa.com,Technician,,1,9 - SalesAndMarketing_Government,3 - FieldService,5 - RegionalFieldService,Hedy Kristen Mcfadden,01-12-2009 00:00,01-06-2011
+Mercedes Josephine Ayala,MJA2380,Mercedes.Josephine.Ayala@dtaa.com,ChiefEngineer,,1,2 - ResearchAndEngineering_Commercial,4 - Engineering,19 - MaterialsEngineering,Ursa Melinda Bentley,01-12-2009 00:00,01-06-2011
+Benjamin Nicolas Ryan,BNR3128,Benjamin.Nicolas.Ryan@dtaa.com,Mathematician,,1,3 - ResearchAndEngineering_Government_Domestic,2 - Research,5 - Lab,Bethany Diana Jordan,01-12-2009 00:00,01-02-2010
+Desirae Zelenia Graham,DZG0889,Desirae.Zelenia.Graham@dtaa.com,ProductionLineWorker,,1,6 - Manufacturing_Government,3 - Assembly,2 - AssemblyDept,Mona Jolene Frye,01-12-2009 00:00,01-06-2011
+Pascale Stephanie Dominguez,PSD1409,Pascale.Stephanie.Dominguez@dtaa.com,MechanicalEngineer,,1,4 - ResearchAndEngineering_Government_Foreign,4 - Engineering,7 - MechanicalEngineering,Ariana Zenia Avery,01-12-2009 00:00,01-06-2011
+Mallory Stacy Horn,MSH2210,Mallory.Stacy.Horn@dtaa.com,StockroomClerk,,1,6 - Manufacturing_Government,3 - Assembly,5 - Stockroom,Malachi Nicolas Ward,01-12-2009 00:00,01-06-2011
+Rahim Tyrone Shannon,RTS2009,Rahim.Tyrone.Shannon@dtaa.com,MechanicalEngineer,,1,3 - ResearchAndEngineering_Government_Domestic,4 - Engineering,16 - TestAndEvalualtion,Elijah Valentine Fuentes,01-12-2009 00:00,01-06-2011
+India Diana Browning,IDB1059,India.Diana.Browning@dtaa.com,ITAdmin,,1,1 - Adminstration,5 - Security,4 - ElectronicSecurity,Timon Duncan Harrison,01-12-2009 00:00,01-06-2011
+Odette Jeanette Bryant,OJB1538,Odette.Jeanette.Bryant@dtaa.com,StockroomClerk,,1,6 - Manufacturing_Government,3 - Assembly,3 - Stockroom,Brianna Ann Webster,01-12-2009 00:00,01-06-2011
+Harrison Byron Dunn,HBD1371,Harrison.Byron.Dunn@dtaa.com,SoftwareDeveloper,Project 33,1,4 - ResearchAndEngineering_Government_Foreign,3 - SoftwareManagement,5 - DesktopSoftware,Zephania Chaim Terry,01-12-2009 00:00,01-06-2011
+Ori Joelle Guerrero,OJG3395,Ori.Joelle.Guerrero@dtaa.com,Technician,Project 2,1,8 - SalesAndMarketing_Commercial,3 - FieldService,5 - RegionalFieldService,John Rahim Reynolds,01-12-2009 00:00,01-07-2010
+Irene Whoopi Warner,IWW0699,Irene.Whoopi.Warner@dtaa.com,ElectricalEngineer,,1,3 - ResearchAndEngineering_Government_Domestic,4 - Engineering,6 - TestAndEvalualtion,Dana Christen Wilkins,01-12-2009 00:00,01-06-2011
+Honorato Jason Rivers,HJR2127,Honorato.Jason.Rivers@dtaa.com,HardwareEngineer,,1,4 - ResearchAndEngineering_Government_Foreign,4 - Engineering,15 - SystemsEngineering,Leo Travis Rojas,01-12-2009 00:00,01-06-2011
+Bradley Xenos Graham,BXG1340,Bradley.Xenos.Graham@dtaa.com,ElectricalEngineer,,1,3 - ResearchAndEngineering_Government_Domestic,4 - Engineering,11 - TestAndEvalualtion,Hakeem Levi Mcgee,01-12-2009 00:00,01-06-2011
+Kessie Lucy Gonzalez,KLG0439,Kessie.Lucy.Gonzalez@dtaa.com,Statistician,,1,10 - PurchasingAndContracts,2 - Pricing,,Halla Ursula Murphy,01-12-2009 00:00,01-06-2011
+Emerald Kirestin Nolan,EKN3760,Emerald.Kirestin.Nolan@dtaa.com,Technician,,1,8 - SalesAndMarketing_Commercial,3 - FieldService,6 - RegionalFieldService,Patience Montana Horton,01-12-2009 00:00,01-06-2011
+Raphael Dustin Barrera,RDB1645,Raphael.Dustin.Barrera@dtaa.com,Salesman,,1,9 - SalesAndMarketing_Government,2 - Sales,2 - RegionalSales,Cheryl Brianna Aguirre,01-12-2009 00:00,01-06-2011
+Elvis Ryder Acosta,ERA0725,Elvis.Ryder.Acosta@dtaa.com,SoftwareQualityEngineer,Project 71,1,4 - ResearchAndEngineering_Government_Foreign,3 - SoftwareManagement,1 - SQA,Rose Angela Salas,01-12-2009 00:00,01-06-2011
+Connor Nicolas Stanton,CNS2548,Connor.Nicolas.Stanton@dtaa.com,MechanicalEngineer,,1,2 - ResearchAndEngineering_Commercial,4 - Engineering,21 - TestAndEvalualtion,Rebecca Stephanie Edwards,01-12-2009 00:00,01-06-2011
+Curran Warren Terrell,CWT3747,Curran.Warren.Terrell@dtaa.com,Technician,,1,8 - SalesAndMarketing_Commercial,3 - FieldService,6 - RegionalFieldService,Patience Montana Horton,01-12-2009 00:00,01-06-2011
+Tanya Jeanette Lindsay,TJL3603,Tanya.Jeanette.Lindsay@dtaa.com,ComputerScientist,Project 97,1,4 - ResearchAndEngineering_Government_Foreign,4 - Engineering,25 - SystemsEngineering,Todd Salvador Fisher,01-12-2009 00:00,01-06-2011
+Josiah Harding Foreman,JHF1356,Josiah.Harding.Foreman@dtaa.com,Scientist,,1,4 - ResearchAndEngineering_Government_Foreign,2 - Research,2 - Lab,Kim Mollie Warren,01-12-2009 00:00,01-06-2011
+Sage Ariel Slater,SAS1098,Sage.Ariel.Slater@dtaa.com,HardwareEngineer,,1,2 - ResearchAndEngineering_Commercial,3 - SoftwareManagement,6 - EmbeddedSoftware,Carl Alfonso Roman,01-12-2009 00:00,01-06-2011
+Thomas Philip Mcpherson,TPM0234,Thomas.Philip.Mcpherson@dtaa.com,SoftwareEngineer,Project 17,1,4 - ResearchAndEngineering_Government_Foreign,3 - SoftwareManagement,2 - DesktopSoftware,Andrew Tobias Hoover,01-12-2009 00:00,01-04-2010
+Raja Randall Diaz,RRD2697,Raja.Randall.Diaz@dtaa.com,MechanicalEngineer,,1,4 - ResearchAndEngineering_Government_Foreign,4 - Engineering,17 - MechanicalEngineering,Tyler Peter Grimes,01-12-2009 00:00,01-06-2011
+John Carl Jensen,JCJ2572,John.Carl.Jensen@dtaa.com,SoftwareDeveloper,,1,3 - ResearchAndEngineering_Government_Domestic,3 - SoftwareManagement,10 - WebSoftware,Brenna Nora Sears,01-12-2009 00:00,01-03-2011
+Jana Vanna Church,JVC2443,Jana.Vanna.Church@dtaa.com,ITAdmin,,1,1 - Adminstration,5 - Security,8 - ElectronicSecurity,Madison Charissa Malone,01-12-2009 00:00,01-07-2010
+Jordan Hedley English,JHE3080,Jordan.Hedley.English@dtaa.com,MechanicalEngineer,,1,2 - ResearchAndEngineering_Commercial,4 - Engineering,22 - MechanicalEngineering,Quinn Madeline Prince,01-12-2009 00:00,01-06-2011
+Solomon John Carney,SJC3900,Solomon.John.Carney@dtaa.com,Scientist,,1,4 - ResearchAndEngineering_Government_Foreign,2 - Research,7 - Lab,Gareth Dante Mccray,01-12-2009 00:00,01-06-2011
+Shannon Rhiannon Patterson,SRP2080,Shannon.Rhiannon.Patterson@dtaa.com,MechanicalEngineer,,1,4 - ResearchAndEngineering_Government_Foreign,4 - Engineering,12 - MechanicalEngineering,George Guy Hayden,01-12-2009 00:00,01-06-2011
+Rudyard Ralph Suarez,RRS2359,Rudyard.Ralph.Suarez@dtaa.com,Technician,,1,9 - SalesAndMarketing_Government,3 - FieldService,3 - RegionalFieldService,Rhea Lydia Stein,01-12-2009 00:00,01-06-2011
+Emerson Phelan Wilkinson,EPW3971,Emerson.Phelan.Wilkinson@dtaa.com,StockroomClerk,,1,6 - Manufacturing_Government,3 - Assembly,13 - Stockroom,Colby Kibo Guzman,01-12-2009 00:00,01-06-2011
+Teagan Colleen Hartman,TCH2233,Teagan.Colleen.Hartman@dtaa.com,ProductionLineWorker,,1,6 - Manufacturing_Government,3 - Assembly,6 - AssemblyDept,Drew Owen Coleman,01-12-2009 00:00,01-06-2011
+Perry Kelly Booker,PKB2483,Perry.Kelly.Booker@dtaa.com,MechanicalEngineer,,1,2 - ResearchAndEngineering_Commercial,4 - Engineering,17 - MechanicalEngineering,Imogene Charde Hicks,01-12-2009 00:00,01-06-2011
+Rhea Shea Wise,RSW3232,Rhea.Shea.Wise@dtaa.com,ComputerScientist,,1,4 - ResearchAndEngineering_Government_Foreign,4 - Engineering,24 - SystemsEngineering,Oliver Brock Howe,01-12-2009 00:00,01-06-2011
+Chelsea Petra Church,CPC0724,Chelsea.Petra.Church@dtaa.com,SoftwareQualityEngineer,Project 16,1,4 - ResearchAndEngineering_Government_Foreign,3 - SoftwareManagement,1 - SQA,Rose Angela Salas,01-12-2009 00:00,01-06-2011
+Brenden Colt Blackburn,BCB0521,Brenden.Colt.Blackburn@dtaa.com,TechnicalWriter,Project 48,1,2 - ResearchAndEngineering_Commercial,4 - Engineering,1 - Publications,Sonia Francesca Leblanc,01-12-2009 00:00,01-06-2011
+Austin Trevor Mendez,ATM1615,Austin.Trevor.Mendez@dtaa.com,Technician,,1,8 - SalesAndMarketing_Commercial,3 - FieldService,2 - RegionalFieldService,Byron Elmo Buchanan,01-12-2009 00:00,01-06-2011
+Nicolas Julian Owens,NJO1460,Nicolas.Julian.Owens@dtaa.com,ElectricalEngineer,,1,4 - ResearchAndEngineering_Government_Foreign,4 - Engineering,10 - SystemsEngineering,Zenia Basia Whitley,01-12-2009 00:00,01-06-2011
+Britanni Yetta Fry,BYF3784,Britanni.Yetta.Fry@dtaa.com,Salesman,,1,9 - SalesAndMarketing_Government,2 - Sales,6 - RegionalSales,Martina Nina Cain,01-12-2009 00:00,01-06-2011
+Indigo Indira Warner,IIW0036,Indigo.Indira.Warner@dtaa.com,SecurityGuard,,1,1 - Adminstration,5 - Security,1 - BuildingSecurity,Malachi Herrod Henson,01-12-2009 00:00,01-06-2011
+Whoopi Maite Maxwell,WMM0873,Whoopi.Maite.Maxwell@dtaa.com,StockroomClerk,,1,6 - Manufacturing_Government,3 - Assembly,1 - Stockroom,Bianca Rebecca Schultz,01-12-2009 00:00,01-02-2010
+Denton Castor Wheeler,DCW1901,Denton.Castor.Wheeler@dtaa.com,Technician,,1,2 - ResearchAndEngineering_Commercial,4 - Engineering,16 - TestAndEvalualtion,Nicole Jennifer Rosario,01-12-2009 00:00,01-06-2011
+Blaze Darius Bowen,BDB2163,Blaze.Darius.Bowen@dtaa.com,StockroomClerk,,1,5 - Manufacturing_Commercial,3 - Assembly,5 - Stockroom,Sade Kendall Guthrie,01-12-2009 00:00,01-06-2011
+Bert Dolan Pope,BDP0031,Bert.Dolan.Pope@dtaa.com,Nurse,,1,1 - Adminstration,4 - Safety,1 - Medical,James Linus Arnold,01-12-2009 00:00,01-06-2011
+Jena Dominique Herman,JDH1550,Jena.Dominique.Herman@dtaa.com,StockroomClerk,,1,6 - Manufacturing_Government,3 - Assembly,3 - Stockroom,Brianna Ann Webster,01-12-2009 00:00,01-06-2011
+Ryder Connor Bauer,RCB0302,Ryder.Connor.Bauer@dtaa.com,StockroomClerk,,1,5 - Manufacturing_Commercial,3 - Assembly,1 - Stockroom,Hammett Zeus Hodge,01-12-2009 00:00,01-06-2011
+Aiko Bianca Manning,ABM3772,Aiko.Bianca.Manning@dtaa.com,Salesman,,1,9 - SalesAndMarketing_Government,2 - Sales,6 - RegionalSales,Martina Nina Cain,01-12-2009 00:00,01-06-2011
+Anthony Bevis Murphy,ABM3687,Anthony.Bevis.Murphy@dtaa.com,ProductionLineWorker,,1,6 - Manufacturing_Government,3 - Assembly,12 - AssemblyDept,Melissa Laura Cardenas,01-12-2009 00:00,01-09-2010
+Wilma Mallory Rose,WMR2723,Wilma.Mallory.Rose@dtaa.com,ElectricalEngineer,,1,4 - ResearchAndEngineering_Government_Foreign,4 - Engineering,18 - ElectricalEngineering,Hammett Hamish Donaldson,01-12-2009 00:00,01-06-2011
+Brady Nicolas Wong,BNW3985,Brady.Nicolas.Wong@dtaa.com,ProductionLineWorker,,1,6 - Manufacturing_Government,3 - Assembly,14 - AssemblyDept,Hillary Zenaida Adkins,01-12-2009 00:00,01-06-2011
+Medge Stacey Thompson,MST2486,Medge.Stacey.Thompson@dtaa.com,MechanicalEngineer,,1,2 - ResearchAndEngineering_Commercial,4 - Engineering,17 - MechanicalEngineering,Imogene Charde Hicks,01-12-2009 00:00,01-06-2011
+Jolie Cara Hayes,JCH1952,Jolie.Cara.Hayes@dtaa.com,MechanicalEngineer,,1,3 - ResearchAndEngineering_Government_Domestic,4 - Engineering,12 - MechanicalEngineering,Lisandra Inez Myers,01-12-2009 00:00,01-06-2011
+Yolanda Iona Phelps,YIP1802,Yolanda.Iona.Phelps@dtaa.com,SoftwareEngineer,Project 44,1,2 - ResearchAndEngineering_Commercial,3 - SoftwareManagement,8 - DesktopSoftware,Lucius Orlando Patton,01-12-2009 00:00,01-02-2010
+Nicole Sacha Mcintosh,NSM1464,Nicole.Sacha.Mcintosh@dtaa.com,ElectricalEngineer,,1,4 - ResearchAndEngineering_Government_Foreign,4 - Engineering,11 - TestAndEvalualtion,Naida Shellie Barlow,01-12-2009 00:00,01-06-2011
+Kameko May Wallace,KMW0259,Kameko.May.Wallace@dtaa.com,MechanicalEngineer,,1,4 - ResearchAndEngineering_Government_Foreign,4 - Engineering,2 - MechanicalEngineering,Vaughan Dustin Bender,01-12-2009 00:00,01-06-2011
+Jamalia Tamara Joyner,JTJ3700,Jamalia.Tamara.Joyner@dtaa.com,ProductionLineWorker,,1,6 - Manufacturing_Government,3 - Assembly,12 - AssemblyDept,Melissa Laura Cardenas,01-12-2009 00:00,01-06-2011
+Patrick Clarke Bryan,PCB1603,Patrick.Clarke.Bryan@dtaa.com,Salesman,,1,8 - SalesAndMarketing_Commercial,2 - Sales,2 - RegionalSales,Troy Hayes Massey,01-12-2009 00:00,01-06-2011
+Thomas Colby Bates,TCB0550,Thomas.Colby.Bates@dtaa.com,ElectricalEngineer,,1,2 - ResearchAndEngineering_Commercial,4 - Engineering,3 - ElectricalEngineering,Fredericka Kessie Stein,01-12-2009 00:00,01-06-2011
+Alec Stone Summers,ASS2760,Alec.Stone.Summers@dtaa.com,MechanicalEngineer,,1,4 - ResearchAndEngineering_Government_Foreign,4 - Engineering,21 - TestAndEvalualtion,Catherine Madonna Owen,01-12-2009 00:00,01-06-2011
+Zane Hilel Burris,ZHB1392,Zane.Hilel.Burris@dtaa.com,WebDeveloper,,1,4 - ResearchAndEngineering_Government_Foreign,3 - SoftwareManagement,7 - WebSoftware,Xena Ayanna Robbins,01-12-2009 00:00,01-06-2011
+Idona Fredericka Castillo,IFC0958,Idona.Fredericka.Castillo@dtaa.com,Salesman,,1,9 - SalesAndMarketing_Government,2 - Sales,1 - RegionalSales,Whoopi Laurel Guy,01-12-2009 00:00,01-03-2010
+Mia Lysandra Walls,MLW2240,Mia.Lysandra.Walls@dtaa.com,ProductionLineWorker,,1,6 - Manufacturing_Government,3 - Assembly,6 - AssemblyDept,Drew Owen Coleman,01-12-2009 00:00,01-06-2011
+Jayme Camille Bryant,JCB3054,Jayme.Camille.Bryant@dtaa.com,ITAdmin,,1,1 - Adminstration,5 - Security,10 - ElectronicSecurity,Lois Rhonda Snow,01-12-2009 00:00,01-06-2011
+Garth Wayne Ware,GWW3788,Garth.Wayne.Ware@dtaa.com,Salesman,,1,9 - SalesAndMarketing_Government,2 - Sales,6 - RegionalSales,Martina Nina Cain,01-12-2009 00:00,01-06-2011
+Thomas Robert Houston,TRH1083,Thomas.Robert.Houston@dtaa.com,ComputerScientist,,1,2 - ResearchAndEngineering_Commercial,3 - SoftwareManagement,5 - DesktopSoftware,Odette Aileen Slater,01-12-2009 00:00,01-06-2011
+Aristotle Charles Hull,ACH0008,Aristotle.Charles.Hull@dtaa.com,VicePresident,Project 5,1,6 - Manufacturing_Government,,,Lydia Serena Lucas,01-12-2009 00:00,01-06-2011
+Cooper Caleb Cohen,CCC0491,Cooper.Caleb.Cohen@dtaa.com,ComputerProgrammer,Project 2,1,2 - ResearchAndEngineering_Commercial,3 - SoftwareManagement,2 - DesktopSoftware,Yolanda Briar Joyner,01-12-2009 00:00,01-06-2011
+Jameson Omar Carson,JOC3621,Jameson.Omar.Carson@dtaa.com,StockroomClerk,,1,5 - Manufacturing_Commercial,3 - Assembly,11 - Stockroom,Rafael Jeremy Sellers,01-12-2009 00:00,01-06-2011
+Violet Carla Hickman,VCH3696,Violet.Carla.Hickman@dtaa.com,ProductionLineWorker,,1,6 - Manufacturing_Government,3 - Assembly,12 - AssemblyDept,Melissa Laura Cardenas,01-12-2009 00:00,01-06-2011
+Imani Montana Snow,IMS0862,Imani.Montana.Snow@dtaa.com,ProductionLineWorker,,1,5 - Manufacturing_Commercial,3 - Assembly,2 - AssemblyDept,August Kasimir Solis,01-12-2009 00:00,01-02-2011
